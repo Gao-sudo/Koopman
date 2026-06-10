@@ -6,8 +6,16 @@ Code for the paper ["Deep learning for universal linear embeddings of nonlinear 
 To run code:
 
 1. Clone respository.
-2. In the data directory, recreate desired dataset(s) by running DiscreteSpectrumExample, Pendulum, FluidFlowOnAttractor, and/or FluidFlowBox in Matlab (or download the datasets from Box [here](https://anl.box.com/s/9s29juzu892dfkhgxa1n1q4mj63nxabn)).
-3. Back in the main directory, run desired experiment(s) with python.
+2. Install MindSpore and NumPy in your Python environment. See the MindSpore installation guide for the package that matches your CPU/GPU/Ascend environment: https://www.mindspore.cn/install
+3. In the data directory, recreate desired dataset(s) by running DiscreteSpectrumExample, Pendulum, FluidFlowOnAttractor, and/or FluidFlowBox in Matlab (or download the datasets from Box [here](https://anl.box.com/s/9s29juzu892dfkhgxa1n1q4mj63nxabn)).
+4. Back in the main directory, run desired experiment(s) with python.
+
+MindSpore migration notes:
+- The training code has been ported from TensorFlow 1.x static graphs to MindSpore `nn.Cell` modules and `TrainOneStepCell`.
+- The experiment entry points are unchanged: run scripts such as `PendulumExperimentBestParams.py` or `FluidFlowBoxExperiment.py`.
+- Model checkpoints are saved with MindSpore `save_checkpoint` at the existing `params['model_path']`.
+- Per-layer weight, bias, error CSV, and parameter pickle outputs keep the original file naming convention so the existing postprocessing notebooks can continue to read trained models.
+- Supported optimizer names are `adam`, `adadelta`, `adagrad`, `ftrl`, and `RMS`.
 
 Notes on running the Python experiments:
 - A GPU is recommended but not required. The code can be run on a GPU or CPU without any changes.

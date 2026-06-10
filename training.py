@@ -2,179 +2,166 @@ import os
 import time
 
 import numpy as np
-import tensorflow as tf
+
+import mindspore as ms
+from mindspore import Tensor, context, nn, ops
 
 import helperfns
 import networkarch as net
 
 
-def define_loss(x, y, g_list, weights, biases, params):
-    """Define the (unregularized) loss functions for the training.
+DTYPE = ms.float64
+REDUCE_MEAN = ops.ReduceMean()
+REDUCE_MAX = ops.ReduceMax()
+REDUCE_SUM = ops.ReduceSum()
 
-    Arguments:
-        x -- placeholder for input
-        y -- list of outputs of network for each shift (each prediction step)
-        g_list -- list of output of encoder for each shift (encoding each step in x)
-        weights -- dictionary of weights for all networks
-        biases -- dictionary of biases for all networks
-        params -- dictionary of parameters for experiment
 
-    Returns:
-        loss1 -- autoencoder loss function
-        loss2 -- dynamics/prediction loss function
-        loss3 -- linearity loss function
-        loss_Linf -- inf norm on autoencoder loss and one-step prediction loss
-        loss -- sum of above four losses
+def _scalar(value):
+    return float(np.asarray(value.asnumpy()))
 
-    Side effects:
-        None
-    """
-    # Minimize the mean squared errors.
-    # subtraction and squaring element-wise, then average over both dimensions
-    # n columns
-    # average of each row (across columns), then average the rows
-    denominator_nonzero = 10 ** (-5)
 
-    # autoencoder loss
+def _to_tensor(array):
+    return Tensor(np.asarray(array, dtype=np.float64), DTYPE)
+
+
+def _mse(value):
+    return REDUCE_MEAN(REDUCE_MEAN(ops.square(value), 1))
+
+
+def _linf(value):
+    return REDUCE_MAX(ops.abs(value))
+
+
+def define_loss(model, x, params):
+    """Compute the unregularized loss components for a batch."""
+    denominator_nonzero = Tensor(10 ** (-5), DTYPE)
+    one = Tensor(1.0, DTYPE)
+    zero = Tensor(0.0, DTYPE)
+
+    y, g_list = model(x)
+
+    x0 = x[0, :, :]
     if params['relative_loss']:
-        loss1_denominator = tf.reduce_mean(tf.reduce_mean(tf.square(tf.squeeze(x[0, :, :])), 1)) + denominator_nonzero
+        loss1_denominator = _mse(x0) + denominator_nonzero
     else:
-        loss1_denominator = tf.to_double(1.0)
+        loss1_denominator = one
 
-    mean_squared_error = tf.reduce_mean(tf.reduce_mean(tf.square(y[0] - tf.squeeze(x[0, :, :])), 1))
-    loss1 = params['recon_lam'] * tf.truediv(mean_squared_error, loss1_denominator)
+    mean_squared_error = _mse(y[0] - x0)
+    loss1 = params['recon_lam'] * (mean_squared_error / loss1_denominator)
 
-    # gets dynamics/prediction
-    loss2 = tf.zeros([1, ], dtype=tf.float64)
+    loss2 = zero
     if params['num_shifts'] > 0:
         for j in np.arange(params['num_shifts']):
-            # xk+1, xk+2, xk+3
             shift = params['shifts'][j]
+            x_shift = x[shift, :, :]
             if params['relative_loss']:
-                loss2_denominator = tf.reduce_mean(
-                    tf.reduce_mean(tf.square(tf.squeeze(x[shift, :, :])), 1)) + denominator_nonzero
+                loss2_denominator = _mse(x_shift) + denominator_nonzero
             else:
-                loss2_denominator = tf.to_double(1.0)
-            loss2 = loss2 + params['recon_lam'] * tf.truediv(
-                tf.reduce_mean(tf.reduce_mean(tf.square(y[j + 1] - tf.squeeze(x[shift, :, :])), 1)), loss2_denominator)
+                loss2_denominator = one
+            loss2 = loss2 + params['recon_lam'] * (_mse(y[j + 1] - x_shift) / loss2_denominator)
         loss2 = loss2 / params['num_shifts']
 
-    # K linear
-    loss3 = tf.zeros([1, ], dtype=tf.float64)
+    loss3 = zero
     count_shifts_middle = 0
     if params['num_shifts_middle'] > 0:
-        # generalization of: next_step = tf.matmul(g_list[0], L_pow)
-        omegas = net.omega_net_apply(params, g_list[0], weights, biases)
-        next_step = net.varying_multiply(g_list[0], omegas, params['delta_t'], params['num_real'],
-                                         params['num_complex_pairs'])
-        # multiply g_list[0] by L (j+1) times
+        omegas = model.omega_net_apply(g_list[0])
+        next_step = net.varying_multiply(g_list[0], omegas, params['delta_t'],
+                                         params['num_real'], params['num_complex_pairs'])
         for j in np.arange(max(params['shifts_middle'])):
             if (j + 1) in params['shifts_middle']:
+                target = g_list[count_shifts_middle + 1]
                 if params['relative_loss']:
-                    loss3_denominator = tf.reduce_mean(
-                        tf.reduce_mean(tf.square(tf.squeeze(g_list[count_shifts_middle + 1])), 1)) + denominator_nonzero
+                    loss3_denominator = _mse(target) + denominator_nonzero
                 else:
-                    loss3_denominator = tf.to_double(1.0)
-                loss3 = loss3 + params['mid_shift_lam'] * tf.truediv(
-                    tf.reduce_mean(tf.reduce_mean(tf.square(next_step - g_list[count_shifts_middle + 1]), 1)),
-                    loss3_denominator)
+                    loss3_denominator = one
+                loss3 = loss3 + params['mid_shift_lam'] * (_mse(next_step - target) / loss3_denominator)
                 count_shifts_middle += 1
-            omegas = net.omega_net_apply(params, next_step, weights, biases)
-            next_step = net.varying_multiply(next_step, omegas, params['delta_t'], params['num_real'],
-                                             params['num_complex_pairs'])
+            omegas = model.omega_net_apply(next_step)
+            next_step = net.varying_multiply(next_step, omegas, params['delta_t'],
+                                             params['num_real'], params['num_complex_pairs'])
 
         loss3 = loss3 / params['num_shifts_middle']
 
-    # inf norm on autoencoder error and one prediction step
+    x1 = x[1, :, :]
     if params['relative_loss']:
-        Linf1_den = tf.norm(tf.norm(tf.squeeze(x[0, :, :]), axis=1, ord=np.inf), ord=np.inf) + denominator_nonzero
-        Linf2_den = tf.norm(tf.norm(tf.squeeze(x[1, :, :]), axis=1, ord=np.inf), ord=np.inf) + denominator_nonzero
+        linf1_den = _linf(x0) + denominator_nonzero
+        linf2_den = _linf(x1) + denominator_nonzero
     else:
-        Linf1_den = tf.to_double(1.0)
-        Linf2_den = tf.to_double(1.0)
+        linf1_den = one
+        linf2_den = one
 
-    Linf1_penalty = tf.truediv(
-        tf.norm(tf.norm(y[0] - tf.squeeze(x[0, :, :]), axis=1, ord=np.inf), ord=np.inf), Linf1_den)
-    Linf2_penalty = tf.truediv(
-        tf.norm(tf.norm(y[1] - tf.squeeze(x[1, :, :]), axis=1, ord=np.inf), ord=np.inf), Linf2_den)
-    loss_Linf = params['Linf_lam'] * (Linf1_penalty + Linf2_penalty)
+    linf1_penalty = _linf(y[0] - x0) / linf1_den
+    linf2_penalty = _linf(y[1] - x1) / linf2_den
+    loss_linf = params['Linf_lam'] * (linf1_penalty + linf2_penalty)
 
-    loss = loss1 + loss2 + loss3 + loss_Linf
+    loss = loss1 + loss2 + loss3 + loss_linf
 
-    return loss1, loss2, loss3, loss_Linf, loss
+    return loss1, loss2, loss3, loss_linf, loss
 
 
-def define_regularization(params, trainable_var, loss, loss1):
-    """Define the regularization and add to loss.
+def define_regularization(params, model):
+    """Compute L1 and L2 regularization terms."""
+    loss_l1 = Tensor(0.0, DTYPE)
+    loss_l2 = Tensor(0.0, DTYPE)
 
-    Arguments:
-        params -- dictionary of parameters for experiment
-        trainable_var -- list of trainable TensorFlow variables
-        loss -- the unregularized loss
-        loss1 -- the autoenocder component of the loss
-
-    Returns:
-        loss_L1 -- L1 regularization on weights W and b
-        loss_L2 -- L2 regularization on weights W
-        regularized_loss -- loss + regularization
-        regularized_loss1 -- loss1 (autoencoder loss) + regularization
-
-    Side effects:
-        None
-    """
     if params['L1_lam']:
-        l1_regularizer = tf.contrib.layers.l1_regularizer(scale=params['L1_lam'], scope=None)
-        # TODO: don't include biases? use weights dict instead?
-        loss_L1 = tf.contrib.layers.apply_regularization(l1_regularizer, weights_list=trainable_var)
-    else:
-        loss_L1 = tf.zeros([1, ], dtype=tf.float64)
+        for parameter in model.trainable_params():
+            loss_l1 = loss_l1 + params['L1_lam'] * REDUCE_SUM(ops.abs(parameter))
 
-    # tf.nn.l2_loss returns number
-    l2_regularizer = tf.add_n([tf.nn.l2_loss(v) for v in trainable_var if 'b' not in v.name])
-    loss_L2 = params['L2_lam'] * l2_regularizer
+    if params['L2_lam']:
+        for value in model.weights.values():
+            loss_l2 = loss_l2 + params['L2_lam'] * 0.5 * REDUCE_SUM(ops.square(value))
 
-    regularized_loss = loss + loss_L1 + loss_L2
-    regularized_loss1 = loss1 + loss_L1 + loss_L2
+    return loss_l1, loss_l2
 
-    return loss_L1, loss_L2, regularized_loss, regularized_loss1
+
+def compute_losses(model, x, params):
+    loss1, loss2, loss3, loss_linf, loss = define_loss(model, x, params)
+    loss_l1, loss_l2 = define_regularization(params, model)
+    regularized_loss = loss + loss_l1 + loss_l2
+    regularized_loss1 = loss1 + loss_l1 + loss_l2
+    return {
+        'loss1': loss1,
+        'loss2': loss2,
+        'loss3': loss3,
+        'loss_linf': loss_linf,
+        'loss': loss,
+        'loss_l1': loss_l1,
+        'loss_l2': loss_l2,
+        'regularized_loss': regularized_loss,
+        'regularized_loss1': regularized_loss1,
+    }
+
+
+class KoopmanLossCell(nn.Cell):
+    def __init__(self, model, params, autoencoder_only=False):
+        super().__init__(auto_prefix=False)
+        self.model = model
+        self.params = params
+        self.autoencoder_only = autoencoder_only
+
+    def construct(self, x):
+        loss1, _, _, _, loss = define_loss(self.model, x, self.params)
+        loss_l1, loss_l2 = define_regularization(self.params, self.model)
+        if self.autoencoder_only:
+            return loss1 + loss_l1 + loss_l2
+        return loss + loss_l1 + loss_l2
 
 
 def try_net(data_val, params):
-    """Run a random experiment for particular params and data.
-
-    Arguments:
-        data_val -- array containing validation dataset
-        params -- dictionary of parameters for experiment
-
-    Returns:
-        None
-
-    Side effects:
-        Changes params dict
-        Saves files
-        Builds TensorFlow graph (reset in main_exp)
-    """
-    # SET UP NETWORK
-    x, y, g_list, weights, biases = net.create_koopman_net(params)
+    """Run one experiment for particular params and data."""
+    model = net.create_koopman_net(params)
+    model.set_train()
 
     max_shifts_to_stack = helperfns.num_shifts_in_stack(params)
 
-    # DEFINE LOSS FUNCTION
-    trainable_var = tf.trainable_variables()
-    loss1, loss2, loss3, loss_Linf, loss = define_loss(x, y, g_list, weights, biases, params)
-    loss_L1, loss_L2, regularized_loss, regularized_loss1 = define_regularization(params, trainable_var, loss, loss1)
-
-    # CHOOSE OPTIMIZATION ALGORITHM
-    optimizer = helperfns.choose_optimizer(params, regularized_loss, trainable_var)
-    optimizer_autoencoder = helperfns.choose_optimizer(params, regularized_loss1, trainable_var)
-
-    # LAUNCH GRAPH AND INITIALIZE
-    sess = tf.Session()
-    saver = tf.train.Saver()
-
-    # Before starting, initialize the variables.  We will 'run' this first.
-    init = tf.global_variables_initializer()
-    sess.run(init)
+    optimizer = helperfns.choose_optimizer(params, model.trainable_params())
+    optimizer_autoencoder = helperfns.choose_optimizer(params, model.trainable_params())
+    train_cell = nn.TrainOneStepCell(KoopmanLossCell(model, params, autoencoder_only=False), optimizer)
+    train_cell_autoencoder = nn.TrainOneStepCell(KoopmanLossCell(model, params, autoencoder_only=True),
+                                                 optimizer_autoencoder)
+    train_cell.set_train()
+    train_cell_autoencoder.set_train()
 
     csv_path = params['model_path'].replace('model', 'error')
     csv_path = csv_path.replace('ckpt', 'csv')
@@ -182,130 +169,117 @@ def try_net(data_val, params):
 
     num_saved_per_file_pass = params['num_steps_per_file_pass'] / 20 + 1
     num_saved = np.floor(num_saved_per_file_pass * params['data_train_len'] * params['num_passes_per_file']).astype(int)
-    train_val_error = np.zeros([num_saved, 16])
+    train_val_error = np.zeros([num_saved, 16], dtype=np.float64)
     count = 0
-    best_error = 10000
+    best_error = 10000.0
 
     data_val_tensor = helperfns.stack_data(data_val, max_shifts_to_stack, params['len_time'])
+    data_val_ms = _to_tensor(data_val_tensor)
 
     start = time.time()
     finished = 0
-    saver.save(sess, params['model_path'])
+    ms.save_checkpoint(model, params['model_path'])
 
-    # TRAINING
-    # loop over training data files
     for f in range(params['data_train_len'] * params['num_passes_per_file']):
         if finished:
             break
-        file_num = (f % params['data_train_len']) + 1  # 1...data_train_len
+        file_num = (f % params['data_train_len']) + 1
 
         if (params['data_train_len'] > 1) or (f == 0):
-            # don't keep reloading data if always same
             data_train = np.loadtxt(('./data/%s_train%d_x.csv' % (params['data_name'], file_num)), delimiter=',',
                                     dtype=np.float64)
             data_train_tensor = helperfns.stack_data(data_train, max_shifts_to_stack, params['len_time'])
             num_examples = data_train_tensor.shape[1]
-            num_batches = int(np.floor(num_examples / params['batch_size']))
+            batch_size = params['batch_size'] if params['batch_size'] else num_examples
+            num_batches = max(1, int(np.floor(num_examples / batch_size)))
 
         ind = np.arange(num_examples)
         np.random.shuffle(ind)
         data_train_tensor = data_train_tensor[:, ind, :]
 
-        # loop over batches in this file
         for step in range(params['num_steps_per_batch'] * num_batches):
-
-            if params['batch_size'] < data_train_tensor.shape[1]:
-                offset = (step * params['batch_size']) % (num_examples - params['batch_size'])
+            if batch_size < data_train_tensor.shape[1]:
+                offset = (step * batch_size) % (num_examples - batch_size)
             else:
                 offset = 0
 
-            batch_data_train = data_train_tensor[:, offset:(offset + params['batch_size']), :]
-
-            feed_dict_train = {x: batch_data_train}
-            feed_dict_train_loss = {x: batch_data_train}
-            feed_dict_val = {x: data_val_tensor}
+            batch_data_train = data_train_tensor[:, offset:(offset + batch_size), :]
+            batch_ms = _to_tensor(batch_data_train)
 
             if (not params['been5min']) and params['auto_first']:
-                sess.run(optimizer_autoencoder, feed_dict=feed_dict_train)
+                train_cell_autoencoder(batch_ms)
             else:
-                sess.run(optimizer, feed_dict=feed_dict_train)
+                train_cell(batch_ms)
 
             if step % 20 == 0:
-                train_error = sess.run(loss, feed_dict=feed_dict_train_loss)
-                val_error = sess.run(loss, feed_dict=feed_dict_val)
+                model.set_train(False)
+                train_losses = compute_losses(model, batch_ms, params)
+                val_losses = compute_losses(model, data_val_ms, params)
+                train_error = _scalar(train_losses['loss'])
+                val_error = _scalar(val_losses['loss'])
 
                 if val_error < (best_error - best_error * (10 ** (-5))):
-                    best_error = val_error.copy()
-                    saver.save(sess, params['model_path'])
-                    reg_train_err = sess.run(regularized_loss, feed_dict=feed_dict_train_loss)
-                    reg_val_err = sess.run(regularized_loss, feed_dict=feed_dict_val)
+                    best_error = val_error
+                    ms.save_checkpoint(model, params['model_path'])
+                    reg_train_err = _scalar(train_losses['regularized_loss'])
+                    reg_val_err = _scalar(val_losses['regularized_loss'])
                     print("New best val error %f (with reg. train err %f and reg. val err %f)" % (
                         best_error, reg_train_err, reg_val_err))
 
                 train_val_error[count, 0] = train_error
                 train_val_error[count, 1] = val_error
-                train_val_error[count, 2] = sess.run(regularized_loss, feed_dict=feed_dict_train_loss)
-                train_val_error[count, 3] = sess.run(regularized_loss, feed_dict=feed_dict_val)
-                train_val_error[count, 4] = sess.run(loss1, feed_dict=feed_dict_train_loss)
-                train_val_error[count, 5] = sess.run(loss1, feed_dict=feed_dict_val)
-                train_val_error[count, 6] = sess.run(loss2, feed_dict=feed_dict_train_loss)
-                train_val_error[count, 7] = sess.run(loss2, feed_dict=feed_dict_val)
-                train_val_error[count, 8] = sess.run(loss3, feed_dict=feed_dict_train_loss)
-                train_val_error[count, 9] = sess.run(loss3, feed_dict=feed_dict_val)
-                train_val_error[count, 10] = sess.run(loss_Linf, feed_dict=feed_dict_train_loss)
-                train_val_error[count, 11] = sess.run(loss_Linf, feed_dict=feed_dict_val)
+                train_val_error[count, 2] = _scalar(train_losses['regularized_loss'])
+                train_val_error[count, 3] = _scalar(val_losses['regularized_loss'])
+                train_val_error[count, 4] = _scalar(train_losses['loss1'])
+                train_val_error[count, 5] = _scalar(val_losses['loss1'])
+                train_val_error[count, 6] = _scalar(train_losses['loss2'])
+                train_val_error[count, 7] = _scalar(val_losses['loss2'])
+                train_val_error[count, 8] = _scalar(train_losses['loss3'])
+                train_val_error[count, 9] = _scalar(val_losses['loss3'])
+                train_val_error[count, 10] = _scalar(train_losses['loss_linf'])
+                train_val_error[count, 11] = _scalar(val_losses['loss_linf'])
                 if np.isnan(train_val_error[count, 10]):
                     params['stop_condition'] = 'loss_Linf is nan'
                     finished = 1
                     break
-                train_val_error[count, 12] = sess.run(loss_L1, feed_dict=feed_dict_train_loss)
-                train_val_error[count, 13] = sess.run(loss_L1, feed_dict=feed_dict_val)
-                train_val_error[count, 14] = sess.run(loss_L2, feed_dict=feed_dict_train_loss)
-                train_val_error[count, 15] = sess.run(loss_L2, feed_dict=feed_dict_val)
+                train_val_error[count, 12] = _scalar(train_losses['loss_l1'])
+                train_val_error[count, 13] = _scalar(val_losses['loss_l1'])
+                train_val_error[count, 14] = _scalar(train_losses['loss_l2'])
+                train_val_error[count, 15] = _scalar(val_losses['loss_l2'])
 
                 np.savetxt(csv_path, train_val_error, delimiter=',')
                 finished, save_now = helperfns.check_progress(start, best_error, params)
                 count = count + 1
                 if save_now:
                     train_val_error_trunc = train_val_error[range(count), :]
-                    helperfns.save_files(sess, csv_path, train_val_error_trunc, params, weights, biases)
+                    helperfns.save_files(model, csv_path, train_val_error_trunc, params)
                 if finished:
                     break
+                model.set_train()
 
             if step > params['num_steps_per_file_pass']:
                 params['stop_condition'] = 'reached num_steps_per_file_pass'
                 break
 
-    # SAVE RESULTS
     train_val_error = train_val_error[range(count), :]
     print(train_val_error)
     params['time_exp'] = time.time() - start
-    saver.restore(sess, params['model_path'])
-    helperfns.save_files(sess, csv_path, train_val_error, params, weights, biases)
-    tf.reset_default_graph()
+    if os.path.exists(params['model_path']):
+        param_dict = ms.load_checkpoint(params['model_path'])
+        ms.load_param_into_net(model, param_dict)
+    helperfns.save_files(model, csv_path, train_val_error, params)
 
 
 def main_exp(params):
-    """Set up and run one random experiment.
-
-    Arguments:
-        params -- dictionary of parameters for experiment
-
-    Returns:
-        None
-
-    Side effects:
-        Changes params dict
-        If doesn't already exist, creates folder params['folder_name']
-        Saves files in that folder
-    """
+    """Set up and run one random experiment."""
     helperfns.set_defaults(params)
 
     if not os.path.exists(params['folder_name']):
         os.makedirs(params['folder_name'])
 
-    tf.set_random_seed(params['seed'])
+    context.set_context(mode=context.PYNATIVE_MODE)
+    ms.set_seed(params['seed'])
     np.random.seed(params['seed'])
-    # data is num_steps x num_examples x n but load flattened version (matrix instead of tensor)
+
     data_val = np.loadtxt(('./data/%s_val_x.csv' % (params['data_name'])), delimiter=',', dtype=np.float64)
     try_net(data_val, params)
