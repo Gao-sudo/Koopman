@@ -15,7 +15,7 @@ def stack_data(data, num_shifts, len_time):
         n = 1
     num_traj = int(data.shape[0] / len_time)
     new_len_time = len_time - num_shifts
-    data_tensor = np.zeros([num_shifts + 1, num_traj * new_len_time, n], dtype=np.float64)
+    data_tensor = np.zeros([num_shifts + 1, num_traj * new_len_time, n], dtype=np.float32)
 
     for j in np.arange(num_shifts + 1):
         for count in np.arange(num_traj):
