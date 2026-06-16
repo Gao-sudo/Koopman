@@ -6,28 +6,17 @@ from mindspore import Tensor, Parameter, nn, ops
 import helperfns
 
 
-DTYPE = ms.float32
-NP_DTYPE = np.float32
-MATMUL = ops.MatMul()
-RELU = ops.ReLU()
-SIGMOID = ops.Sigmoid()
-EXP = ops.Exp()
-COS = ops.Cos()
-SIN = ops.Sin()
-SQUARE = ops.Square()
-CONCAT_AXIS1 = ops.Concat(axis=1)
-STACK_AXIS1 = ops.Stack(axis=1)
-STACK_AXIS2 = ops.Stack(axis=2)
+DTYPE = ms.float64
 REDUCE_SUM_KEEP = ops.ReduceSum(keep_dims=True)
 
 
 def _as_tensor(array):
-    return Tensor(np.asarray(array, dtype=NP_DTYPE), DTYPE)
+    return Tensor(np.asarray(array, dtype=np.float64), DTYPE)
 
 
 def _truncated_normal(shape, stddev):
     size = int(np.prod(shape))
-    values = np.empty(size, dtype=NP_DTYPE)
+    values = np.empty(size, dtype=np.float64)
     filled = 0
     limit = 2.0 * stddev
     while filled < size:
@@ -60,17 +49,17 @@ def weight_array(shape, var_name, distribution='tn', scale=0.1):
             raise ValueError(
                 'Initialization for %s is not correct shape. Expecting (%d,%d), but find (%d,%d) in %s.' % (
                     var_name, shape[0], shape[1], initial.shape[0], initial.shape[1], distribution))
-    return np.asarray(initial, dtype=NP_DTYPE)
+    return np.asarray(initial, dtype=np.float64)
 
 
 def bias_array(shape, var_name, distribution=''):
     if distribution:
-        initial = np.genfromtxt(distribution, delimiter=',', dtype=NP_DTYPE)
+        initial = np.genfromtxt(distribution, delimiter=',', dtype=np.float64)
         if initial.shape != tuple(shape):
             initial = np.reshape(initial, shape)
     else:
-        initial = np.zeros(shape, dtype=NP_DTYPE)
-    return np.asarray(initial, dtype=NP_DTYPE)
+        initial = np.zeros(shape, dtype=np.float64)
+    return np.asarray(initial, dtype=np.float64)
 
 
 def weight_variable(shape, var_name, distribution='tn', scale=0.1):
@@ -88,7 +77,7 @@ class LinearLayer(nn.Cell):
         self.bias = bias_variable([out_width], bias_name, dist_bias)
 
     def construct(self, x):
-        return MATMUL(x, self.weight) + self.bias
+        return ops.matmul(x, self.weight) + self.bias
 
 
 class FeedForward(nn.Cell):
@@ -121,25 +110,21 @@ class FeedForward(nn.Cell):
 
 def apply_activation(x, act_type):
     if act_type == 'sigmoid':
-        return SIGMOID(x)
+        return ops.sigmoid(x)
     if act_type == 'relu':
-        return RELU(x)
+        return ops.relu(x)
     if act_type == 'elu':
-        if hasattr(ops, 'Elu'):
-            return ops.Elu()(x)
-        if hasattr(ops, 'ELU'):
-            return ops.ELU()(x)
-        raise AttributeError("This MindSpore version does not provide an ELU primitive")
+        return ops.elu(x)
     return x
 
 
 def form_complex_conjugate_block(omegas, delta_t):
-    scale = EXP(omegas[:, 1] * delta_t)
-    entry11 = scale * COS(omegas[:, 0] * delta_t)
-    entry12 = scale * SIN(omegas[:, 0] * delta_t)
-    row1 = STACK_AXIS1((entry11, -entry12))
-    row2 = STACK_AXIS1((entry12, entry11))
-    return STACK_AXIS2((row1, row2))
+    scale = ops.exp(omegas[:, 1] * delta_t)
+    entry11 = scale * ops.cos(omegas[:, 0] * delta_t)
+    entry12 = scale * ops.sin(omegas[:, 0] * delta_t)
+    row1 = ops.stack((entry11, -entry12), axis=1)
+    row2 = ops.stack((entry12, entry11), axis=1)
+    return ops.stack((row1, row2), axis=2)
 
 
 def varying_multiply(y, omegas, delta_t, num_real, num_complex_pairs):
@@ -148,23 +133,23 @@ def varying_multiply(y, omegas, delta_t, num_real, num_complex_pairs):
         ind = 2 * j
         pair = y[:, ind:ind + 2]
         omega = omegas[j]
-        scale = EXP(omega[:, 1:2] * delta_t)
-        cos_term = COS(omega[:, 0:1] * delta_t)
-        sin_term = SIN(omega[:, 0:1] * delta_t)
+        scale = ops.exp(omega[:, 1:2] * delta_t)
+        cos_term = ops.cos(omega[:, 0:1] * delta_t)
+        sin_term = ops.sin(omega[:, 0:1] * delta_t)
         first = scale * (cos_term * pair[:, 0:1] - sin_term * pair[:, 1:2])
         second = scale * (sin_term * pair[:, 0:1] + cos_term * pair[:, 1:2])
-        complex_list.append(CONCAT_AXIS1((first, second)))
+        complex_list.append(ops.concat((first, second), axis=1))
 
     real_list = []
     for j in np.arange(num_real):
         ind = 2 * num_complex_pairs + j
-        real_list.append(y[:, ind:ind + 1] * EXP(omegas[num_complex_pairs + j] * delta_t))
+        real_list.append(y[:, ind:ind + 1] * ops.exp(omegas[num_complex_pairs + j] * delta_t))
 
     if complex_list and real_list:
-        return CONCAT_AXIS1(tuple(complex_list + real_list))
+        return ops.concat(tuple(complex_list + real_list), axis=1)
     if complex_list:
-        return CONCAT_AXIS1(tuple(complex_list))
-    return CONCAT_AXIS1(tuple(real_list))
+        return ops.concat(tuple(complex_list), axis=1)
+    return ops.concat(tuple(real_list), axis=1)
 
 
 class KoopmanNet(nn.Cell):
@@ -241,7 +226,7 @@ class KoopmanNet(nn.Cell):
         for j in np.arange(self.params['num_complex_pairs']):
             ind = 2 * j
             pair_of_columns = ycoords[:, ind:ind + 2]
-            radius_of_pair = REDUCE_SUM_KEEP(SQUARE(pair_of_columns), 1)
+            radius_of_pair = REDUCE_SUM_KEEP(ops.square(pair_of_columns), 1)
             omegas.append(self.omega_complex[j](radius_of_pair))
 
         for j in np.arange(self.params['num_real']):
@@ -285,9 +270,9 @@ def create_koopman_net(params):
 
 def encoder_apply_one_shift(prev_layer, weights, biases, act_type, name='E', num_encoder_weights=1):
     for i in np.arange(num_encoder_weights - 1):
-        prev_layer = MATMUL(prev_layer, weights['W%s%d' % (name, i + 1)]) + biases['b%s%d' % (name, i + 1)]
+        prev_layer = ops.matmul(prev_layer, weights['W%s%d' % (name, i + 1)]) + biases['b%s%d' % (name, i + 1)]
         prev_layer = apply_activation(prev_layer, act_type)
-    return MATMUL(prev_layer, weights['W%s%d' % (name, num_encoder_weights)]) + biases[
+    return ops.matmul(prev_layer, weights['W%s%d' % (name, num_encoder_weights)]) + biases[
         'b%s%d' % (name, num_encoder_weights)]
 
 
@@ -297,7 +282,7 @@ def omega_net_apply(params, ycoords, weights, biases):
         temp_name = 'OC%d_' % (j + 1)
         ind = 2 * j
         pair_of_columns = ycoords[:, ind:ind + 2]
-        radius_of_pair = REDUCE_SUM_KEEP(SQUARE(pair_of_columns), 1)
+        radius_of_pair = REDUCE_SUM_KEEP(ops.square(pair_of_columns), 1)
         omegas.append(encoder_apply_one_shift(radius_of_pair, weights, biases, params['act_type'],
                                               name=temp_name, num_encoder_weights=params['num_omega_weights']))
     for j in np.arange(params['num_real']):

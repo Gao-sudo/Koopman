@@ -1,0 +1,37 @@
+nohup: ignoring input
+setting default name of experiment
+setting default path for model
+[3, 130, 3, 3, 130, 3]
+[1, 20, 20, 2]
+[1, 20, 20, 1]
+setting default: activation function is ReLU
+setting default: choosing random seed of 330402212 and saving to params
+setting default: biases in main net will be init. to default number
+setting default: biases in auxiliary net will be init. to default number
+setting default: scale for weights in main net is 0.1 (applies to tn distribution)
+setting default: scale for weights in omega net is 0.1 (applies to tn distribution)
+setting default: loss is not relative
+setting default: penalty on all shifts from 1 to num_shifts
+setting default: penalty on all middle shifts from 1 to num_shifts_middle
+./exp4_best/FluidFlowBox_2026_06_11_18_14_46_353558_error.csv
+New best val error 0.169314 (with reg. train err 0.158912 and reg. val err 0.169314)
+been5min reached, err = 0.169314399361610 < 0.450000000000000
+New best val error 0.099770 (with reg. train err 0.108566 and reg. val err 0.099770)
+New best val error 0.045931 (with reg. train err 0.046319 and reg. val err 0.045931)
+New best val error 0.032856 (with reg. train err 0.033496 and reg. val err 0.032856)
+New best val error 0.027524 (with reg. train err 0.029022 and reg. val err 0.027524)
+New best val error 0.024656 (with reg. train err 0.025620 and reg. val err 0.024656)
+Traceback (most recent call last):
+  File "FluidFlowBoxExperimentBestParams.py", line 63, in <module>
+    training.main_exp(copy.deepcopy(params))
+  File "/home/ma-user/work/Koopman/training.py", line 287, in main_exp
+    try_net(data_val, params)
+  File "/home/ma-user/work/Koopman/training.py", line 192, in try_net
+    dtype=np.float64)
+  File "/home/ma-user/anaconda3/envs/MindSpore/lib/python3.7/site-packages/numpy/lib/npyio.py", line 961, in loadtxt
+    fh = np.lib._datasource.open(fname, 'rt', encoding=encoding)
+  File "/home/ma-user/anaconda3/envs/MindSpore/lib/python3.7/site-packages/numpy/lib/_datasource.py", line 195, in open
+    return ds.open(path, mode, encoding=encoding, newline=newline)
+  File "/home/ma-user/anaconda3/envs/MindSpore/lib/python3.7/site-packages/numpy/lib/_datasource.py", line 535, in open
+    raise IOError("%s not found." % path)
+OSError: ./data/FluidFlowBox_train4_x.csv not found.

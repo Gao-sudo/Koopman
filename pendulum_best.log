@@ -1,0 +1,1563 @@
+nohup: ignoring input
+setting default name of experiment
+setting default path for model
+[2, 80, 80, 2, 2, 80, 80, 2]
+[1, 170, 2]
+[1, 170, 1]
+setting default: activation function is ReLU
+setting default: choosing random seed of 665410108 and saving to params
+setting default: biases in main net will be init. to default number
+setting default: biases in auxiliary net will be init. to default number
+setting default: scale for weights in main net is 0.1 (applies to tn distribution)
+setting default: scale for weights in omega net is 0.1 (applies to tn distribution)
+setting default: loss is not relative
+setting default: penalty on all shifts from 1 to num_shifts
+setting default: penalty on all middle shifts from 1 to num_shifts_middle
+./exp2_best/Pendulum_2026_06_11_14_51_39_617323_error.csv
+New best val error 0.004157 (with reg. train err 0.003983 and reg. val err 0.004157)
+been5min reached, err = 0.004156535025686 < 0.250000000000000
+New best val error 0.001682 (with reg. train err 0.001525 and reg. val err 0.001682)
+New best val error 0.000866 (with reg. train err 0.000857 and reg. val err 0.000866)
+New best val error 0.000443 (with reg. train err 0.000415 and reg. val err 0.000443)
+New best val error 0.000319 (with reg. train err 0.000296 and reg. val err 0.000319)
+New best val error 0.000273 (with reg. train err 0.000249 and reg. val err 0.000273)
+New best val error 0.000233 (with reg. train err 0.000223 and reg. val err 0.000233)
+New best val error 0.000206 (with reg. train err 0.000214 and reg. val err 0.000206)
+New best val error 0.000192 (with reg. train err 0.000180 and reg. val err 0.000192)
+New best val error 0.000174 (with reg. train err 0.000167 and reg. val err 0.000174)
+New best val error 0.000163 (with reg. train err 0.000157 and reg. val err 0.000163)
+New best val error 0.000155 (with reg. train err 0.000140 and reg. val err 0.000155)
+New best val error 0.000148 (with reg. train err 0.000140 and reg. val err 0.000148)
+New best val error 0.000137 (with reg. train err 0.000134 and reg. val err 0.000137)
+New best val error 0.000133 (with reg. train err 0.000128 and reg. val err 0.000133)
+New best val error 0.000126 (with reg. train err 0.000117 and reg. val err 0.000126)
+New best val error 0.000118 (with reg. train err 0.000111 and reg. val err 0.000118)
+New best val error 0.000114 (with reg. train err 0.000105 and reg. val err 0.000114)
+New best val error 0.000108 (with reg. train err 0.000105 and reg. val err 0.000108)
+been20min reached, err = 0.000108384992927 < 0.020000000000000
+New best val error 0.000107 (with reg. train err 0.000100 and reg. val err 0.000107)
+New best val error 0.000104 (with reg. train err 0.000107 and reg. val err 0.000104)
+New best val error 0.000101 (with reg. train err 0.000095 and reg. val err 0.000101)
+New best val error 0.000090 (with reg. train err 0.000086 and reg. val err 0.000090)
+New best val error 0.000087 (with reg. train err 0.000088 and reg. val err 0.000087)
+New best val error 0.000081 (with reg. train err 0.000073 and reg. val err 0.000081)
+New best val error 0.000078 (with reg. train err 0.000080 and reg. val err 0.000078)
+New best val error 0.000073 (with reg. train err 0.000072 and reg. val err 0.000073)
+New best val error 0.000071 (with reg. train err 0.000067 and reg. val err 0.000071)
+been40min reached, err = 0.000071061338531 < 0.002000000000000
+New best val error 0.000071 (with reg. train err 0.000070 and reg. val err 0.000071)
+New best val error 0.000069 (with reg. train err 0.000065 and reg. val err 0.000069)
+New best val error 0.000065 (with reg. train err 0.000063 and reg. val err 0.000065)
+New best val error 0.000061 (with reg. train err 0.000062 and reg. val err 0.000061)
+been1hr reached, err = 0.000061217309849 < 0.000200000000000
+min train: 0.000058520425, min val: 0.000061217310, min reg. train: 0.000058520425, min reg. val: 0.000061217310
+New best val error 0.000060 (with reg. train err 0.000056 and reg. val err 0.000060)
+New best val error 0.000059 (with reg. train err 0.000056 and reg. val err 0.000059)
+New best val error 0.000058 (with reg. train err 0.000060 and reg. val err 0.000058)
+New best val error 0.000057 (with reg. train err 0.000057 and reg. val err 0.000057)
+New best val error 0.000054 (with reg. train err 0.000054 and reg. val err 0.000054)
+New best val error 0.000054 (with reg. train err 0.000052 and reg. val err 0.000054)
+New best val error 0.000052 (with reg. train err 0.000052 and reg. val err 0.000052)
+New best val error 0.000051 (with reg. train err 0.000047 and reg. val err 0.000051)
+New best val error 0.000049 (with reg. train err 0.000048 and reg. val err 0.000049)
+New best val error 0.000049 (with reg. train err 0.000051 and reg. val err 0.000049)
+New best val error 0.000049 (with reg. train err 0.000045 and reg. val err 0.000049)
+New best val error 0.000048 (with reg. train err 0.000048 and reg. val err 0.000048)
+New best val error 0.000044 (with reg. train err 0.000042 and reg. val err 0.000044)
+New best val error 0.000044 (with reg. train err 0.000043 and reg. val err 0.000044)
+New best val error 0.000042 (with reg. train err 0.000043 and reg. val err 0.000042)
+New best val error 0.000040 (with reg. train err 0.000038 and reg. val err 0.000040)
+New best val error 0.000038 (with reg. train err 0.000035 and reg. val err 0.000038)
+New best val error 0.000038 (with reg. train err 0.000036 and reg. val err 0.000038)
+New best val error 0.000037 (with reg. train err 0.000037 and reg. val err 0.000037)
+New best val error 0.000035 (with reg. train err 0.000034 and reg. val err 0.000035)
+New best val error 0.000033 (with reg. train err 0.000031 and reg. val err 0.000033)
+New best val error 0.000033 (with reg. train err 0.000031 and reg. val err 0.000033)
+too slowly improving in first two hours: err 0.000032698841096
+[[3.98270413e-03 4.15653503e-03 3.98270413e-03 ... 0.00000000e+00
+  8.11314720e-13 8.11314720e-13]
+ [1.40704051e-01 1.50776744e-01 1.40704051e-01 ... 0.00000000e+00
+  8.26882345e-13 8.26882345e-13]
+ [5.39846122e-01 5.97464859e-01 5.39846122e-01 ... 0.00000000e+00
+  8.58199091e-13 8.58199091e-13]
+ ...
+ [8.82477543e-05 8.33968370e-05 8.82477543e-05 ... 0.00000000e+00
+  1.51909279e-12 1.51909279e-12]
+ [5.28822711e-05 5.16938453e-05 5.28822711e-05 ... 0.00000000e+00
+  1.51342242e-12 1.51342242e-12]
+ [3.79838275e-05 3.87991204e-05 3.79838275e-05 ... 0.00000000e+00
+  1.51187450e-12 1.51187450e-12]]
+min train: 0.000031203690, min val: 0.000032698841, min reg. train: 0.000031203690, min reg. val: 0.000032698841
+setting default name of experiment
+setting default path for model
+[2, 80, 80, 2, 2, 80, 80, 2]
+[1, 170, 2]
+[1, 170, 1]
+setting default: activation function is ReLU
+setting default: choosing random seed of 253214043 and saving to params
+setting default: biases in main net will be init. to default number
+setting default: biases in auxiliary net will be init. to default number
+setting default: scale for weights in main net is 0.1 (applies to tn distribution)
+setting default: scale for weights in omega net is 0.1 (applies to tn distribution)
+setting default: loss is not relative
+setting default: penalty on all shifts from 1 to num_shifts
+setting default: penalty on all middle shifts from 1 to num_shifts_middle
+./exp2_best/Pendulum_2026_06_11_16_52_05_138414_error.csv
+New best val error 0.003820 (with reg. train err 0.003751 and reg. val err 0.003820)
+been5min reached, err = 0.003820294281468 < 0.250000000000000
+been20min reached, err = 0.003820294281468 < 0.020000000000000
+too slowly improving in first 40 min: err 0.003820294281468
+[[3.75064253e-03 3.82029428e-03 3.75064253e-03 ... 0.00000000e+00
+  8.31934239e-13 8.31934239e-13]
+ [           nan            nan            nan ... 0.00000000e+00
+             nan            nan]
+ [           nan            nan            nan ... 0.00000000e+00
+             nan            nan]
+ ...
+ [           nan            nan            nan ... 0.00000000e+00
+             nan            nan]
+ [           nan            nan            nan ... 0.00000000e+00
+             nan            nan]
+ [           nan            nan            nan ... 0.00000000e+00
+             nan            nan]]
+min train: nan, min val: nan, min reg. train: nan, min reg. val: nan
+setting default name of experiment
+setting default path for model
+[2, 80, 80, 2, 2, 80, 80, 2]
+[1, 170, 2]
+[1, 170, 1]
+setting default: activation function is ReLU
+setting default: choosing random seed of 964993321 and saving to params
+setting default: biases in main net will be init. to default number
+setting default: biases in auxiliary net will be init. to default number
+setting default: scale for weights in main net is 0.1 (applies to tn distribution)
+setting default: scale for weights in omega net is 0.1 (applies to tn distribution)
+setting default: loss is not relative
+setting default: penalty on all shifts from 1 to num_shifts
+setting default: penalty on all middle shifts from 1 to num_shifts_middle
+./exp2_best/Pendulum_2026_06_11_17_32_11_598841_error.csv
+New best val error 0.003537 (with reg. train err 0.003678 and reg. val err 0.003537)
+been5min reached, err = 0.003536530071869 < 0.250000000000000
+been20min reached, err = 0.003536530071869 < 0.020000000000000
+too slowly improving in first 40 min: err 0.003536530071869
+[[3.67844012e-03 3.53653007e-03 3.67844012e-03 ... 0.00000000e+00
+  8.55133347e-13 8.55133347e-13]
+ [           nan            nan            nan ... 0.00000000e+00
+             nan            nan]
+ [           nan            nan            nan ... 0.00000000e+00
+             nan            nan]
+ ...
+ [           nan            nan            nan ... 0.00000000e+00
+             nan            nan]
+ [           nan            nan            nan ... 0.00000000e+00
+             nan            nan]
+ [           nan            nan            nan ... 0.00000000e+00
+             nan            nan]]
+min train: nan, min val: nan, min reg. train: nan, min reg. val: nan
+setting default name of experiment
+setting default path for model
+[2, 80, 80, 2, 2, 80, 80, 2]
+[1, 170, 2]
+[1, 170, 1]
+setting default: activation function is ReLU
+setting default: choosing random seed of 960664773 and saving to params
+setting default: biases in main net will be init. to default number
+setting default: biases in auxiliary net will be init. to default number
+setting default: scale for weights in main net is 0.1 (applies to tn distribution)
+setting default: scale for weights in omega net is 0.1 (applies to tn distribution)
+setting default: loss is not relative
+setting default: penalty on all shifts from 1 to num_shifts
+setting default: penalty on all middle shifts from 1 to num_shifts_middle
+./exp2_best/Pendulum_2026_06_11_18_12_13_147453_error.csv
+New best val error 0.005248 (with reg. train err 0.004691 and reg. val err 0.005248)
+been5min reached, err = 0.005247976630926 < 0.250000000000000
+been20min reached, err = 0.005247976630926 < 0.020000000000000
+too slowly improving in first 40 min: err 0.005247976630926
+[[4.69090370e-03 5.24797663e-03 4.69090370e-03 ... 0.00000000e+00
+  8.38281972e-13 8.38281972e-13]
+ [           nan            nan            nan ... 0.00000000e+00
+             nan            nan]
+ [           nan            nan            nan ... 0.00000000e+00
+             nan            nan]
+ ...
+ [           nan            nan            nan ... 0.00000000e+00
+             nan            nan]
+ [           nan            nan            nan ... 0.00000000e+00
+             nan            nan]
+ [           nan            nan            nan ... 0.00000000e+00
+             nan            nan]]
+min train: nan, min val: nan, min reg. train: nan, min reg. val: nan
+setting default name of experiment
+setting default path for model
+[2, 80, 80, 2, 2, 80, 80, 2]
+[1, 170, 2]
+[1, 170, 1]
+setting default: activation function is ReLU
+setting default: choosing random seed of 542728307 and saving to params
+setting default: biases in main net will be init. to default number
+setting default: biases in auxiliary net will be init. to default number
+setting default: scale for weights in main net is 0.1 (applies to tn distribution)
+setting default: scale for weights in omega net is 0.1 (applies to tn distribution)
+setting default: loss is not relative
+setting default: penalty on all shifts from 1 to num_shifts
+setting default: penalty on all middle shifts from 1 to num_shifts_middle
+./exp2_best/Pendulum_2026_06_11_18_52_39_140927_error.csv
+New best val error 0.005719 (with reg. train err 0.005441 and reg. val err 0.005719)
+been5min reached, err = 0.005719113629311 < 0.250000000000000
+New best val error 0.002663 (with reg. train err 0.002439 and reg. val err 0.002663)
+New best val error 0.000913 (with reg. train err 0.000883 and reg. val err 0.000913)
+New best val error 0.000449 (with reg. train err 0.000421 and reg. val err 0.000449)
+New best val error 0.000347 (with reg. train err 0.000314 and reg. val err 0.000347)
+New best val error 0.000274 (with reg. train err 0.000258 and reg. val err 0.000274)
+New best val error 0.000236 (with reg. train err 0.000220 and reg. val err 0.000236)
+New best val error 0.000217 (with reg. train err 0.000212 and reg. val err 0.000217)
+New best val error 0.000201 (with reg. train err 0.000192 and reg. val err 0.000201)
+New best val error 0.000180 (with reg. train err 0.000181 and reg. val err 0.000180)
+New best val error 0.000177 (with reg. train err 0.000174 and reg. val err 0.000177)
+New best val error 0.000159 (with reg. train err 0.000153 and reg. val err 0.000159)
+New best val error 0.000152 (with reg. train err 0.000151 and reg. val err 0.000152)
+New best val error 0.000142 (with reg. train err 0.000139 and reg. val err 0.000142)
+New best val error 0.000134 (with reg. train err 0.000130 and reg. val err 0.000134)
+New best val error 0.000134 (with reg. train err 0.000118 and reg. val err 0.000134)
+New best val error 0.000131 (with reg. train err 0.000127 and reg. val err 0.000131)
+New best val error 0.000123 (with reg. train err 0.000111 and reg. val err 0.000123)
+New best val error 0.000116 (with reg. train err 0.000113 and reg. val err 0.000116)
+New best val error 0.000113 (with reg. train err 0.000103 and reg. val err 0.000113)
+been20min reached, err = 0.000112693938718 < 0.020000000000000
+New best val error 0.000109 (with reg. train err 0.000102 and reg. val err 0.000109)
+New best val error 0.000108 (with reg. train err 0.000102 and reg. val err 0.000108)
+New best val error 0.000105 (with reg. train err 0.000099 and reg. val err 0.000105)
+New best val error 0.000105 (with reg. train err 0.000102 and reg. val err 0.000105)
+New best val error 0.000093 (with reg. train err 0.000086 and reg. val err 0.000093)
+New best val error 0.000092 (with reg. train err 0.000083 and reg. val err 0.000092)
+New best val error 0.000087 (with reg. train err 0.000083 and reg. val err 0.000087)
+New best val error 0.000085 (with reg. train err 0.000083 and reg. val err 0.000085)
+New best val error 0.000084 (with reg. train err 0.000081 and reg. val err 0.000084)
+New best val error 0.000080 (with reg. train err 0.000082 and reg. val err 0.000080)
+New best val error 0.000078 (with reg. train err 0.000071 and reg. val err 0.000078)
+New best val error 0.000078 (with reg. train err 0.000074 and reg. val err 0.000078)
+New best val error 0.000076 (with reg. train err 0.000070 and reg. val err 0.000076)
+been40min reached, err = 0.000075548312452 < 0.002000000000000
+New best val error 0.000074 (with reg. train err 0.000077 and reg. val err 0.000074)
+New best val error 0.000073 (with reg. train err 0.000068 and reg. val err 0.000073)
+New best val error 0.000070 (with reg. train err 0.000070 and reg. val err 0.000070)
+New best val error 0.000069 (with reg. train err 0.000064 and reg. val err 0.000069)
+been1hr reached, err = 0.000068613393523 < 0.000200000000000
+min train: 0.000063664440, min val: 0.000068613394, min reg. train: 0.000063664440, min reg. val: 0.000068613394
+New best val error 0.000068 (with reg. train err 0.000065 and reg. val err 0.000068)
+New best val error 0.000066 (with reg. train err 0.000063 and reg. val err 0.000066)
+New best val error 0.000062 (with reg. train err 0.000064 and reg. val err 0.000062)
+New best val error 0.000062 (with reg. train err 0.000063 and reg. val err 0.000062)
+New best val error 0.000057 (with reg. train err 0.000055 and reg. val err 0.000057)
+New best val error 0.000057 (with reg. train err 0.000053 and reg. val err 0.000057)
+New best val error 0.000055 (with reg. train err 0.000053 and reg. val err 0.000055)
+New best val error 0.000053 (with reg. train err 0.000050 and reg. val err 0.000053)
+New best val error 0.000053 (with reg. train err 0.000048 and reg. val err 0.000053)
+New best val error 0.000048 (with reg. train err 0.000048 and reg. val err 0.000048)
+too slowly improving in first two hours: err 0.000047964404075
+[[5.44139883e-03 5.71911363e-03 5.44139883e-03 ... 0.00000000e+00
+  8.38287393e-13 8.38287393e-13]
+ [1.85687572e-01 1.80120379e-01 1.85687572e-01 ... 0.00000000e+00
+  8.59276246e-13 8.59276246e-13]
+ [5.19824803e-01 6.32402480e-01 5.19824803e-01 ... 0.00000000e+00
+  8.94520948e-13 8.94520948e-13]
+ ...
+ [1.09703113e-04 9.97674433e-05 1.09703113e-04 ... 0.00000000e+00
+  1.54168085e-12 1.54168085e-12]
+ [1.48468389e-04 1.47626342e-04 1.48468389e-04 ... 0.00000000e+00
+  1.51560329e-12 1.51560329e-12]
+ [7.50871259e-05 8.45931208e-05 7.50871259e-05 ... 0.00000000e+00
+  1.50469090e-12 1.50469090e-12]]
+min train: 0.000041445197, min val: 0.000047964404, min reg. train: 0.000041445197, min reg. val: 0.000047964404
+setting default name of experiment
+setting default path for model
+[2, 80, 80, 2, 2, 80, 80, 2]
+[1, 170, 2]
+[1, 170, 1]
+setting default: activation function is ReLU
+setting default: choosing random seed of 146173374 and saving to params
+setting default: biases in main net will be init. to default number
+setting default: biases in auxiliary net will be init. to default number
+setting default: scale for weights in main net is 0.1 (applies to tn distribution)
+setting default: scale for weights in omega net is 0.1 (applies to tn distribution)
+setting default: loss is not relative
+setting default: penalty on all shifts from 1 to num_shifts
+setting default: penalty on all middle shifts from 1 to num_shifts_middle
+./exp2_best/Pendulum_2026_06_11_20_52_44_108147_error.csv
+New best val error 0.003649 (with reg. train err 0.003408 and reg. val err 0.003649)
+been5min reached, err = 0.003649210091680 < 0.250000000000000
+been20min reached, err = 0.003649210091680 < 0.020000000000000
+too slowly improving in first 40 min: err 0.003649210091680
+[[3.40835378e-03 3.64921009e-03 3.40835378e-03 ... 0.00000000e+00
+  8.37608140e-13 8.37608140e-13]
+ [           nan            nan            nan ... 0.00000000e+00
+             nan            nan]
+ [           nan            nan            nan ... 0.00000000e+00
+             nan            nan]
+ ...
+ [           nan            nan            nan ... 0.00000000e+00
+             nan            nan]
+ [           nan            nan            nan ... 0.00000000e+00
+             nan            nan]
+ [           nan            nan            nan ... 0.00000000e+00
+             nan            nan]]
+min train: nan, min val: nan, min reg. train: nan, min reg. val: nan
+setting default name of experiment
+setting default path for model
+[2, 80, 80, 2, 2, 80, 80, 2]
+[1, 170, 2]
+[1, 170, 1]
+setting default: activation function is ReLU
+setting default: choosing random seed of 132510075 and saving to params
+setting default: biases in main net will be init. to default number
+setting default: biases in auxiliary net will be init. to default number
+setting default: scale for weights in main net is 0.1 (applies to tn distribution)
+setting default: scale for weights in omega net is 0.1 (applies to tn distribution)
+setting default: loss is not relative
+setting default: penalty on all shifts from 1 to num_shifts
+setting default: penalty on all middle shifts from 1 to num_shifts_middle
+./exp2_best/Pendulum_2026_06_11_21_33_24_999780_error.csv
+New best val error 0.004723 (with reg. train err 0.004830 and reg. val err 0.004723)
+been5min reached, err = 0.004722988698632 < 0.250000000000000
+been20min reached, err = 0.004722988698632 < 0.020000000000000
+too slowly improving in first 40 min: err 0.004722988698632
+[[4.83005401e-03 4.72298870e-03 4.83005401e-03 4.72298870e-03
+  1.43982843e-03 1.35326525e-03 1.44431693e-03 1.35168352e-03
+  1.94590271e-03 2.01803399e-03 5.92949290e-09 5.85572923e-09
+  0.00000000e+00 0.00000000e+00 8.45856100e-13 8.45856100e-13]
+ [           nan            nan            nan            nan
+  1.35642698e-03 1.36006530e-03 1.34984253e-03 1.35840871e-03
+             nan            nan 5.72538816e-09 5.85767346e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.30394497e-03 1.36047020e-03 1.30549795e-03 1.35885691e-03
+             nan            nan 5.84257309e-09 5.85487703e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.34400150e-03 1.36069686e-03 1.34615519e-03 1.35906262e-03
+             nan            nan 5.76499648e-09 5.85101168e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.24956085e-03 1.36137556e-03 1.25424168e-03 1.35947927e-03
+             nan            nan 5.93154725e-09 5.82967985e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.34263828e-03 1.36151200e-03 1.33601506e-03 1.35957787e-03
+             nan            nan 5.76542547e-09 5.82704729e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.45713659e-03 1.36032386e-03 1.47092331e-03 1.35853142e-03
+             nan            nan 5.69139091e-09 5.84749671e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.28089485e-03 1.36223063e-03 1.28026388e-03 1.36025273e-03
+             nan            nan 5.89424287e-09 5.83719872e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.32991921e-03 1.36099488e-03 1.32797495e-03 1.35914015e-03
+             nan            nan 5.87797810e-09 5.83617243e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.37127494e-03 1.36238721e-03 1.36970927e-03 1.36034621e-03
+             nan            nan 5.57135360e-09 5.84190163e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.43586320e-03 1.36125891e-03 1.43212383e-03 1.35949638e-03
+             nan            nan 5.63849545e-09 5.83770543e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.41191843e-03 1.35970977e-03 1.41693605e-03 1.35827553e-03
+             nan            nan 5.70544412e-09 5.87433968e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.29859429e-03 1.35869440e-03 1.29837391e-03 1.35738088e-03
+             nan            nan 5.78309578e-09 5.89540639e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.39026344e-03 1.35902013e-03 1.37565413e-03 1.35748705e-03
+             nan            nan 5.38343325e-09 5.87834581e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.33926305e-03 1.36085087e-03 1.32109912e-03 1.35910092e-03
+             nan            nan 5.79725734e-09 5.84314286e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.31868117e-03 1.36113178e-03 1.33654743e-03 1.35949452e-03
+             nan            nan 5.54855628e-09 5.84571902e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.33991323e-03 1.36222295e-03 1.35819206e-03 1.36028242e-03
+             nan            nan 5.54177015e-09 5.83532689e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.43014942e-03 1.36350957e-03 1.42676535e-03 1.36143574e-03
+             nan            nan 5.82629589e-09 5.85519100e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.47690764e-03 1.36348698e-03 1.45471899e-03 1.36135321e-03
+             nan            nan 5.78498272e-09 5.85776982e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.31403760e-03 1.36224634e-03 1.30832708e-03 1.36022258e-03
+             nan            nan 5.54705704e-09 5.83954796e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.24982791e-03 1.36034680e-03 1.25735777e-03 1.35869079e-03
+             nan            nan 5.46173640e-09 5.85414783e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.45003258e-03 1.35942688e-03 1.46585039e-03 1.35796180e-03
+             nan            nan 5.63920288e-09 5.87636872e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.30095892e-03 1.35837309e-03 1.29147118e-03 1.35697634e-03
+             nan            nan 5.46839019e-09 5.89550719e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.37476518e-03 1.35991478e-03 1.35907962e-03 1.35842524e-03
+             nan            nan 5.81311133e-09 5.86858739e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.22940005e-03 1.36087171e-03 1.24647247e-03 1.35925761e-03
+             nan            nan 5.59017055e-09 5.84998405e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.36008055e-03 1.36441924e-03 1.36618770e-03 1.36266707e-03
+             nan            nan 5.48478862e-09 5.84762949e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.49575190e-03 1.36350398e-03 1.48858549e-03 1.36161968e-03
+             nan            nan 5.91987614e-09 5.84578030e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.37354049e-03 1.36360072e-03 1.37293839e-03 1.36142352e-03
+             nan            nan 5.67500047e-09 5.86092952e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.33100653e-03 1.36028801e-03 1.31236052e-03 1.35838834e-03
+             nan            nan 5.32629629e-09 5.84280135e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.54221046e-03 1.35898963e-03 1.54926931e-03 1.35737890e-03
+             nan            nan 5.48493695e-09 5.87470650e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.35149190e-03 1.35925843e-03 1.34491979e-03 1.35769264e-03
+             nan            nan 5.63606806e-09 5.87323479e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.36386557e-03 1.36087975e-03 1.36181514e-03 1.35936157e-03
+             nan            nan 5.95700600e-09 5.85513815e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.30291702e-03 1.36122259e-03 1.29845820e-03 1.35948649e-03
+             nan            nan 5.77653969e-09 5.83946846e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.18143973e-03 1.36036915e-03 1.18537678e-03 1.35859998e-03
+             nan            nan 5.86230353e-09 5.84806692e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.39421516e-03 1.36212457e-03 1.39137718e-03 1.36006263e-03
+             nan            nan 5.78090464e-09 5.83998361e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.25242327e-03 1.36328675e-03 1.25830329e-03 1.36124541e-03
+             nan            nan 5.72666137e-09 5.85137272e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.19723624e-03 1.36399432e-03 1.19659747e-03 1.36199524e-03
+             nan            nan 5.41452572e-09 5.85634030e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.35863700e-03 1.36112468e-03 1.36560947e-03 1.35926914e-03
+             nan            nan 5.85231019e-09 5.83459681e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.40582235e-03 1.35929324e-03 1.41336839e-03 1.35766191e-03
+             nan            nan 5.92821481e-09 5.86930504e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.31689536e-03 1.35955622e-03 1.30145741e-03 1.35795795e-03
+             nan            nan 5.71721825e-09 5.86742210e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.42241293e-03 1.36016356e-03 1.41809881e-03 1.35854760e-03
+             nan            nan 5.71683501e-09 5.85855986e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.27166486e-03 1.36078219e-03 1.26964122e-03 1.35904772e-03
+             nan            nan 5.94307670e-09 5.84474780e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.36369828e-03 1.36094715e-03 1.35035941e-03 1.35927519e-03
+             nan            nan 5.80312332e-09 5.84603876e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.28540164e-03 1.36123330e-03 1.28444610e-03 1.35966041e-03
+             nan            nan 5.88983173e-09 5.84802606e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.31973473e-03 1.36327418e-03 1.31840410e-03 1.36139197e-03
+             nan            nan 5.81023407e-09 5.84339199e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.43745425e-03 1.36312679e-03 1.43891969e-03 1.36104831e-03
+             nan            nan 5.35627143e-09 5.85149795e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.38038769e-03 1.36016868e-03 1.38532196e-03 1.35837682e-03
+             nan            nan 5.87421045e-09 5.84949778e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.26009400e-03 1.35979452e-03 1.25530397e-03 1.35815656e-03
+             nan            nan 5.90331517e-09 5.86214677e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.41437701e-03 1.35927857e-03 1.40745833e-03 1.35770894e-03
+             nan            nan 5.97107386e-09 5.87274496e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.36293028e-03 1.35995506e-03 1.35953014e-03 1.35822757e-03
+             nan            nan 5.69553471e-09 5.85547699e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.23704772e-03 1.36056449e-03 1.22401922e-03 1.35883759e-03
+             nan            nan 5.73224623e-09 5.84778403e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.43694133e-03 1.36139861e-03 1.45081826e-03 1.35961361e-03
+             nan            nan 5.65335823e-09 5.83493831e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.31844205e-03 1.36285019e-03 1.32707157e-03 1.36107078e-03
+             nan            nan 5.87944360e-09 5.83378279e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.37086562e-03 1.36334565e-03 1.37225399e-03 1.36143563e-03
+             nan            nan 5.63715474e-09 5.84551296e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.34856615e-03 1.36365416e-03 1.34282559e-03 1.36164005e-03
+             nan            nan 5.91647487e-09 5.85375659e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]]
+min train: nan, min val: nan, min reg. train: nan, min reg. val: nan
+setting default name of experiment
+setting default path for model
+[2, 80, 80, 2, 2, 80, 80, 2]
+[1, 170, 2]
+[1, 170, 1]
+setting default: activation function is ReLU
+setting default: choosing random seed of 732231208 and saving to params
+setting default: biases in main net will be init. to default number
+setting default: biases in auxiliary net will be init. to default number
+setting default: scale for weights in main net is 0.1 (applies to tn distribution)
+setting default: scale for weights in omega net is 0.1 (applies to tn distribution)
+setting default: loss is not relative
+setting default: penalty on all shifts from 1 to num_shifts
+setting default: penalty on all middle shifts from 1 to num_shifts_middle
+./exp2_best/Pendulum_2026_06_11_22_13_56_407129_error.csv
+New best val error 0.003732 (with reg. train err 0.003783 and reg. val err 0.003732)
+been5min reached, err = 0.003732162294909 < 0.250000000000000
+been20min reached, err = 0.003732162294909 < 0.020000000000000
+too slowly improving in first 40 min: err 0.003732162294909
+[[3.78293474e-03 3.73216229e-03 3.78293474e-03 3.73216229e-03
+  1.31914765e-03 1.36090571e-03 1.32244825e-03 1.36092328e-03
+  1.14133302e-03 1.01032760e-03 5.86806026e-09 5.83494986e-09
+  0.00000000e+00 0.00000000e+00 7.67046311e-13 7.67046311e-13]
+ [           nan            nan            nan            nan
+  1.31505111e-03 1.35945668e-03 1.31059287e-03 1.35763339e-03
+             nan            nan 5.65209746e-09 5.85757265e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.41297851e-03 1.35982025e-03 1.40729314e-03 1.35800813e-03
+             nan            nan 5.97195138e-09 5.85309801e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.35645887e-03 1.35978556e-03 1.34833087e-03 1.35804596e-03
+             nan            nan 5.69717207e-09 5.85711479e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.37238088e-03 1.36074843e-03 1.36125914e-03 1.35893584e-03
+             nan            nan 5.64526825e-09 5.84123283e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.16905023e-03 1.36100408e-03 1.16758526e-03 1.35916518e-03
+             nan            nan 5.72147085e-09 5.83684745e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.37036399e-03 1.36094890e-03 1.37071440e-03 1.35912455e-03
+             nan            nan 5.70065861e-09 5.83822901e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.32510252e-03 1.36193924e-03 1.33111142e-03 1.35983166e-03
+             nan            nan 5.49937607e-09 5.83999160e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.30260806e-03 1.36369921e-03 1.30545488e-03 1.36160548e-03
+             nan            nan 5.74896974e-09 5.85802740e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.40150893e-03 1.36326696e-03 1.39134377e-03 1.36114552e-03
+             nan            nan 5.75603831e-09 5.85494409e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.29358051e-03 1.36120443e-03 1.28425460e-03 1.35944271e-03
+             nan            nan 5.59830138e-09 5.83837245e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.41375454e-03 1.36028195e-03 1.42240443e-03 1.35868357e-03
+             nan            nan 5.85012971e-09 5.85798876e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.36707118e-03 1.36038952e-03 1.35949987e-03 1.35870127e-03
+             nan            nan 5.60609381e-09 5.85192650e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.27474882e-03 1.36067718e-03 1.28298684e-03 1.35900406e-03
+             nan            nan 5.26641442e-09 5.84918203e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.33265066e-03 1.36104925e-03 1.34861481e-03 1.35929429e-03
+             nan            nan 5.42174661e-09 5.84052229e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.26093754e-03 1.36090606e-03 1.26756483e-03 1.35903666e-03
+             nan            nan 5.88586868e-09 5.83654147e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.19668362e-03 1.36156019e-03 1.20705611e-03 1.35972968e-03
+             nan            nan 5.44755885e-09 5.83080695e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.30818936e-03 1.36214064e-03 1.30678131e-03 1.36012235e-03
+             nan            nan 5.62495961e-09 5.83813087e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.25683728e-03 1.36315625e-03 1.25825941e-03 1.36094121e-03
+             nan            nan 5.78527493e-09 5.85806248e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.29761570e-03 1.36231165e-03 1.29729474e-03 1.36010314e-03
+             nan            nan 5.50290968e-09 5.84863091e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.31167471e-03 1.36055844e-03 1.29860407e-03 1.35875377e-03
+             nan            nan 5.87975935e-09 5.84394932e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.28014188e-03 1.35974900e-03 1.27539970e-03 1.35805621e-03
+             nan            nan 5.62388003e-09 5.85995341e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.29236525e-03 1.35976251e-03 1.29086117e-03 1.35826704e-03
+             nan            nan 5.33945466e-09 5.87022653e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.42657000e-03 1.35998300e-03 1.41851522e-03 1.35827099e-03
+             nan            nan 5.61005153e-09 5.85588422e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.32562593e-03 1.36067532e-03 1.34338147e-03 1.35887275e-03
+             nan            nan 5.90251670e-09 5.84261706e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.42725813e-03 1.36234215e-03 1.41529425e-03 1.36031804e-03
+             nan            nan 5.70681635e-09 5.84062931e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.31158833e-03 1.36285590e-03 1.31360255e-03 1.36079814e-03
+             nan            nan 5.91677951e-09 5.84769522e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.34900387e-03 1.36314787e-03 1.35741697e-03 1.36097160e-03
+             nan            nan 5.96836625e-09 5.85623061e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.26655202e-03 1.36125134e-03 1.26918347e-03 1.35929522e-03
+             nan            nan 5.77773651e-09 5.82826720e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.40035083e-03 1.35996274e-03 1.41378690e-03 1.35824643e-03
+             nan            nan 5.96376681e-09 5.85592774e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.34059170e-03 1.36037113e-03 1.35679927e-03 1.35887670e-03
+             nan            nan 5.96442495e-09 5.86255711e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.34131336e-03 1.36073423e-03 1.32393255e-03 1.35927275e-03
+             nan            nan 5.79872772e-09 5.86006221e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.42644602e-03 1.36064296e-03 1.42377696e-03 1.35896145e-03
+             nan            nan 5.74253178e-09 5.84917403e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.40366482e-03 1.36044982e-03 1.40512979e-03 1.35859801e-03
+             nan            nan 5.65042679e-09 5.84300830e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.27281388e-03 1.36227347e-03 1.27229339e-03 1.36020046e-03
+             nan            nan 5.83933435e-09 5.84215254e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.21311028e-03 1.36301946e-03 1.22320827e-03 1.36091665e-03
+             nan            nan 5.03921971e-09 5.85151927e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.36047252e-03 1.36316055e-03 1.35443301e-03 1.36095250e-03
+             nan            nan 5.87209037e-09 5.85779469e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.33467931e-03 1.36285031e-03 1.33127242e-03 1.36079930e-03
+             nan            nan 5.88090865e-09 5.84732796e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.34755089e-03 1.36098079e-03 1.35530578e-03 1.35918905e-03
+             nan            nan 5.73735326e-09 5.83946358e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.30603614e-03 1.36012770e-03 1.30206230e-03 1.35849719e-03
+             nan            nan 5.82785953e-09 5.85823212e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.34751992e-03 1.35945191e-03 1.36519421e-03 1.35804876e-03
+             nan            nan 5.60696956e-09 5.87953153e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.24512869e-03 1.35994807e-03 1.24294881e-03 1.35834352e-03
+             nan            nan 5.80058002e-09 5.86191451e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.29544758e-03 1.36034505e-03 1.29985192e-03 1.35865610e-03
+             nan            nan 5.57089486e-09 5.85244297e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.32786261e-03 1.36116112e-03 1.33315392e-03 1.35928346e-03
+             nan            nan 5.49042767e-09 5.83308335e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.32413639e-03 1.36302202e-03 1.32073462e-03 1.36099500e-03
+             nan            nan 5.80814286e-09 5.84797455e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.35370740e-03 1.36235775e-03 1.36038393e-03 1.36031315e-03
+             nan            nan 5.38709344e-09 5.84176041e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.34450989e-03 1.36220397e-03 1.35638786e-03 1.36028498e-03
+             nan            nan 5.15034859e-09 5.83406834e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.40957721e-03 1.36104017e-03 1.40057306e-03 1.35935203e-03
+             nan            nan 5.73272763e-09 5.84408877e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.31032092e-03 1.36022328e-03 1.30587735e-03 1.35866774e-03
+             nan            nan 5.62545655e-09 5.86104409e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.30154786e-03 1.35978195e-03 1.30176952e-03 1.35817216e-03
+             nan            nan 5.95956307e-09 5.86381743e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.32885540e-03 1.36008579e-03 1.32209039e-03 1.35836832e-03
+             nan            nan 5.82741633e-09 5.85428239e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.26992364e-03 1.36049942e-03 1.27022702e-03 1.35879603e-03
+             nan            nan 5.52888357e-09 5.84979221e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.36845396e-03 1.36150140e-03 1.36541959e-03 1.35957811e-03
+             nan            nan 5.91448091e-09 5.82691317e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.36965059e-03 1.36239582e-03 1.38678751e-03 1.36025995e-03
+             nan            nan 5.72164227e-09 5.84635451e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.43070251e-03 1.36339909e-03 1.42534589e-03 1.36123330e-03
+             nan            nan 5.56586155e-09 5.85835247e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]]
+min train: nan, min val: nan, min reg. train: nan, min reg. val: nan
+setting default name of experiment
+setting default path for model
+[2, 80, 80, 2, 2, 80, 80, 2]
+[1, 170, 2]
+[1, 170, 1]
+setting default: activation function is ReLU
+setting default: choosing random seed of 677292372 and saving to params
+setting default: biases in main net will be init. to default number
+setting default: biases in auxiliary net will be init. to default number
+setting default: scale for weights in main net is 0.1 (applies to tn distribution)
+setting default: scale for weights in omega net is 0.1 (applies to tn distribution)
+setting default: loss is not relative
+setting default: penalty on all shifts from 1 to num_shifts
+setting default: penalty on all middle shifts from 1 to num_shifts_middle
+./exp2_best/Pendulum_2026_06_11_22_54_33_680774_error.csv
+New best val error 0.003575 (with reg. train err 0.003830 and reg. val err 0.003575)
+been5min reached, err = 0.003575422801077 < 0.250000000000000
+New best val error 0.002106 (with reg. train err 0.001994 and reg. val err 0.002106)
+New best val error 0.001069 (with reg. train err 0.001001 and reg. val err 0.001069)
+New best val error 0.000756 (with reg. train err 0.000783 and reg. val err 0.000756)
+New best val error 0.000495 (with reg. train err 0.000453 and reg. val err 0.000495)
+New best val error 0.000344 (with reg. train err 0.000333 and reg. val err 0.000344)
+New best val error 0.000287 (with reg. train err 0.000273 and reg. val err 0.000287)
+New best val error 0.000250 (with reg. train err 0.000233 and reg. val err 0.000250)
+New best val error 0.000215 (with reg. train err 0.000216 and reg. val err 0.000215)
+New best val error 0.000200 (with reg. train err 0.000188 and reg. val err 0.000200)
+New best val error 0.000185 (with reg. train err 0.000165 and reg. val err 0.000185)
+New best val error 0.000174 (with reg. train err 0.000170 and reg. val err 0.000174)
+New best val error 0.000165 (with reg. train err 0.000148 and reg. val err 0.000165)
+New best val error 0.000156 (with reg. train err 0.000151 and reg. val err 0.000156)
+New best val error 0.000146 (with reg. train err 0.000149 and reg. val err 0.000146)
+New best val error 0.000143 (with reg. train err 0.000139 and reg. val err 0.000143)
+been20min reached, err = 0.000142867749673 < 0.020000000000000
+New best val error 0.000135 (with reg. train err 0.000130 and reg. val err 0.000135)
+New best val error 0.000129 (with reg. train err 0.000126 and reg. val err 0.000129)
+New best val error 0.000125 (with reg. train err 0.000126 and reg. val err 0.000125)
+New best val error 0.000119 (with reg. train err 0.000111 and reg. val err 0.000119)
+New best val error 0.000114 (with reg. train err 0.000107 and reg. val err 0.000114)
+New best val error 0.000108 (with reg. train err 0.000099 and reg. val err 0.000108)
+New best val error 0.000102 (with reg. train err 0.000093 and reg. val err 0.000102)
+New best val error 0.000097 (with reg. train err 0.000098 and reg. val err 0.000097)
+New best val error 0.000095 (with reg. train err 0.000099 and reg. val err 0.000095)
+been40min reached, err = 0.000094885748695 < 0.002000000000000
+New best val error 0.000091 (with reg. train err 0.000094 and reg. val err 0.000091)
+New best val error 0.000089 (with reg. train err 0.000081 and reg. val err 0.000089)
+New best val error 0.000086 (with reg. train err 0.000081 and reg. val err 0.000086)
+New best val error 0.000081 (with reg. train err 0.000078 and reg. val err 0.000081)
+New best val error 0.000080 (with reg. train err 0.000081 and reg. val err 0.000080)
+been1hr reached, err = 0.000079526580521 < 0.000200000000000
+min train: 0.000077282428, min val: 0.000079526581, min reg. train: 0.000077282428, min reg. val: 0.000079526581
+New best val error 0.000079 (with reg. train err 0.000080 and reg. val err 0.000079)
+New best val error 0.000079 (with reg. train err 0.000071 and reg. val err 0.000079)
+New best val error 0.000079 (with reg. train err 0.000079 and reg. val err 0.000079)
+New best val error 0.000073 (with reg. train err 0.000070 and reg. val err 0.000073)
+New best val error 0.000071 (with reg. train err 0.000072 and reg. val err 0.000071)
+New best val error 0.000069 (with reg. train err 0.000062 and reg. val err 0.000069)
+New best val error 0.000068 (with reg. train err 0.000062 and reg. val err 0.000068)
+New best val error 0.000062 (with reg. train err 0.000063 and reg. val err 0.000062)
+New best val error 0.000061 (with reg. train err 0.000052 and reg. val err 0.000061)
+too slowly improving in first two hours: err 0.000061230668507
+[[3.82990669e-03 3.57542280e-03 3.82990669e-03 ... 0.00000000e+00
+  8.50859639e-13 8.50859639e-13]
+ [1.17264934e-01 1.11593992e-01 1.17264934e-01 ... 0.00000000e+00
+  8.65097924e-13 8.65097924e-13]
+ [7.29217231e-01 7.47721374e-01 7.29217231e-01 ... 0.00000000e+00
+  9.00864236e-13 9.00864236e-13]
+ ...
+ [6.28348207e-05 6.22956286e-05 6.28348207e-05 ... 0.00000000e+00
+  1.56746805e-12 1.56746805e-12]
+ [7.11135435e-05 7.70161132e-05 7.11135435e-05 ... 0.00000000e+00
+  1.57103757e-12 1.57103757e-12]
+ [5.21407965e-05 6.12306685e-05 5.21407965e-05 ... 0.00000000e+00
+  1.57395223e-12 1.57395223e-12]]
+min train: 0.000052140796, min val: 0.000061230669, min reg. train: 0.000052140796, min reg. val: 0.000061230669
+setting default name of experiment
+setting default path for model
+[2, 80, 80, 2, 2, 80, 80, 2]
+[1, 170, 2]
+[1, 170, 1]
+setting default: activation function is ReLU
+setting default: choosing random seed of 109623872 and saving to params
+setting default: biases in main net will be init. to default number
+setting default: biases in auxiliary net will be init. to default number
+setting default: scale for weights in main net is 0.1 (applies to tn distribution)
+setting default: scale for weights in omega net is 0.1 (applies to tn distribution)
+setting default: loss is not relative
+setting default: penalty on all shifts from 1 to num_shifts
+setting default: penalty on all middle shifts from 1 to num_shifts_middle
+./exp2_best/Pendulum_2026_06_12_00_55_09_353706_error.csv
+New best val error 0.004140 (with reg. train err 0.004340 and reg. val err 0.004140)
+been5min reached, err = 0.004139754455537 < 0.250000000000000
+been20min reached, err = 0.004139754455537 < 0.020000000000000
+too slowly improving in first 40 min: err 0.004139754455537
+[[4.33994085e-03 4.13975446e-03 4.33994085e-03 4.13975446e-03
+  1.36351853e-03 1.34598219e-03 1.35986216e-03 1.34398311e-03
+  1.61655457e-03 1.44978310e-03 5.75052894e-09 5.83937254e-09
+  0.00000000e+00 0.00000000e+00 8.28254511e-13 8.28254511e-13]
+ [           nan            nan            nan            nan
+  1.40038691e-03 1.35958043e-03 1.38451881e-03 1.35797425e-03
+             nan            nan 5.95837690e-09 5.86667293e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.38630625e-03 1.36002037e-03 1.37238915e-03 1.35854143e-03
+             nan            nan 5.71572745e-09 5.86781779e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.24921033e-03 1.35966472e-03 1.23663992e-03 1.35820440e-03
+             nan            nan 5.61168578e-09 5.87346616e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.47776399e-03 1.35929999e-03 1.48140383e-03 1.35768403e-03
+             nan            nan 5.75914783e-09 5.87003557e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.35902769e-03 1.36036670e-03 1.37965719e-03 1.35850743e-03
+             nan            nan 5.86069504e-09 5.84370641e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.35202799e-03 1.36088859e-03 1.35299948e-03 1.35902059e-03
+             nan            nan 5.86497961e-09 5.83681947e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.38342811e-03 1.36213726e-03 1.38538459e-03 1.36032410e-03
+             nan            nan 5.91286664e-09 5.82802739e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.30259281e-03 1.35961873e-03 1.30176090e-03 1.35800568e-03
+             nan            nan 5.74769432e-09 5.86580073e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.34654483e-03 1.36171083e-03 1.32671406e-03 1.35966903e-03
+             nan            nan 5.80663739e-09 5.83438498e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.29869091e-03 1.36074785e-03 1.28907466e-03 1.35909359e-03
+             nan            nan 5.91613869e-09 5.84932369e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.37281069e-03 1.35941699e-03 1.38886005e-03 1.35816203e-03
+             nan            nan 5.75640469e-09 5.88868998e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.27147464e-03 1.35848764e-03 1.27218361e-03 1.35726656e-03
+             nan            nan 5.60194158e-09 5.90399507e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.39002141e-03 1.35934912e-03 1.38507155e-03 1.35809975e-03
+             nan            nan 5.99181726e-09 5.88994942e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.16250478e-03 1.36082887e-03 1.15380622e-03 1.35895004e-03
+             nan            nan 5.69439695e-09 5.83701754e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.37548405e-03 1.36050256e-03 1.36478990e-03 1.35867181e-03
+             nan            nan 5.88404969e-09 5.84337201e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.27325684e-03 1.36322575e-03 1.28141162e-03 1.36052130e-03
+             nan            nan 5.68252689e-09 5.87806293e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.38353452e-03 1.36351655e-03 1.38984388e-03 1.36115786e-03
+             nan            nan 5.65341729e-09 5.86802962e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.26870524e-03 1.36436801e-03 1.26319879e-03 1.36226404e-03
+             nan            nan 5.63214853e-09 5.86503957e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.17724400e-03 1.36250199e-03 1.16316788e-03 1.36113854e-03
+             nan            nan 5.97876948e-09 5.84627990e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.40570418e-03 1.35959208e-03 1.40684575e-03 1.35844632e-03
+             nan            nan 5.55653035e-09 5.89309090e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.26369321e-03 1.35902967e-03 1.27129676e-03 1.35774387e-03
+             nan            nan 5.73222536e-09 5.89216809e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.36326812e-03 1.36165263e-03 1.34970818e-03 1.35934923e-03
+             nan            nan 5.72533265e-09 5.84496185e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.33590109e-03 1.36120548e-03 1.32622931e-03 1.35903165e-03
+             nan            nan 5.79154458e-09 5.83422466e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.29825692e-03 1.36071246e-03 1.30211434e-03 1.35881780e-03
+             nan            nan 5.74292569e-09 5.83766369e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.37286552e-03 1.36191654e-03 1.37652142e-03 1.36023178e-03
+             nan            nan 5.70451819e-09 5.83436943e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.35219831e-03 1.36352517e-03 1.35054544e-03 1.36137870e-03
+             nan            nan 5.92783245e-09 5.85874815e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.33436825e-03 1.36331038e-03 1.32571382e-03 1.36117102e-03
+             nan            nan 5.74703485e-09 5.85622972e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.22664485e-03 1.36101525e-03 1.22199522e-03 1.35930243e-03
+             nan            nan 5.95441341e-09 5.84310689e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.25825359e-03 1.35964807e-03 1.26721105e-03 1.35823048e-03
+             nan            nan 5.38799361e-09 5.87611604e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.33719901e-03 1.35963073e-03 1.33994792e-03 1.35818170e-03
+             nan            nan 5.97642513e-09 5.87455729e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.35481288e-03 1.35916180e-03 1.35886844e-03 1.35770696e-03
+             nan            nan 5.55724267e-09 5.88062488e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.38878333e-03 1.35966029e-03 1.38893665e-03 1.35795714e-03
+             nan            nan 5.77978421e-09 5.86061599e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.29962980e-03 1.36070501e-03 1.31474552e-03 1.35885447e-03
+             nan            nan 5.88249627e-09 5.83991433e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.42960821e-03 1.36214716e-03 1.44590868e-03 1.35998440e-03
+             nan            nan 5.89610449e-09 5.84478954e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.42389827e-03 1.36279024e-03 1.42730214e-03 1.36058382e-03
+             nan            nan 5.76743009e-09 5.85379301e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.20021065e-03 1.36405358e-03 1.18831242e-03 1.36170187e-03
+             nan            nan 5.73473846e-09 5.87324811e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.38711836e-03 1.36074668e-03 1.38742325e-03 1.35887309e-03
+             nan            nan 5.70598280e-09 5.83826809e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.34679209e-03 1.35949871e-03 1.34699279e-03 1.35791569e-03
+             nan            nan 5.42734924e-09 5.86901860e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.47823687e-03 1.35968591e-03 1.47074321e-03 1.35848916e-03
+             nan            nan 5.79740878e-09 5.88868332e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.33848295e-03 1.36134750e-03 1.35216385e-03 1.36005646e-03
+             nan            nan 5.80163739e-09 5.86297189e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.50071096e-03 1.36124645e-03 1.50796375e-03 1.35952968e-03
+             nan            nan 5.93592908e-09 5.84018345e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.31138833e-03 1.36069499e-03 1.30735571e-03 1.35876902e-03
+             nan            nan 5.81274140e-09 5.83642024e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.44122704e-03 1.36304484e-03 1.44335791e-03 1.36070151e-03
+             nan            nan 6.03471895e-09 5.86240656e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.35653268e-03 1.36433216e-03 1.35947415e-03 1.36189663e-03
+             nan            nan 5.94867577e-09 5.87959192e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.42019941e-03 1.36459537e-03 1.41844084e-03 1.36233668e-03
+             nan            nan 5.98657524e-09 5.87444005e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.42644031e-03 1.36164122e-03 1.43288425e-03 1.36003760e-03
+             nan            nan 5.15392573e-09 5.84178528e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.28988631e-03 1.35991583e-03 1.27778866e-03 1.35857984e-03
+             nan            nan 5.64943292e-09 5.87733817e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.25207833e-03 1.35937531e-03 1.23956753e-03 1.35801523e-03
+             nan            nan 5.75736125e-09 5.88303894e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.31783448e-03 1.35945855e-03 1.31334411e-03 1.35785306e-03
+             nan            nan 5.64680169e-09 5.86838045e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.38726260e-03 1.36093423e-03 1.37751049e-03 1.35915959e-03
+             nan            nan 5.77954262e-09 5.84087667e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.36012211e-03 1.36091223e-03 1.36304914e-03 1.35913410e-03
+             nan            nan 5.90086380e-09 5.84096416e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.37982517e-03 1.36166136e-03 1.38151273e-03 1.35981815e-03
+             nan            nan 5.69960301e-09 5.82901238e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.30402145e-03 1.36353308e-03 1.30232819e-03 1.36134098e-03
+             nan            nan 5.40610667e-09 5.86091975e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.29855680e-03 1.36387837e-03 1.27814093e-03 1.36160606e-03
+             nan            nan 5.63322944e-09 5.86800653e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]]
+min train: nan, min val: nan, min reg. train: nan, min reg. val: nan
+setting default name of experiment
+setting default path for model
+[2, 80, 80, 2, 2, 80, 80, 2]
+[1, 170, 2]
+[1, 170, 1]
+setting default: activation function is ReLU
+setting default: choosing random seed of 42907385 and saving to params
+setting default: biases in main net will be init. to default number
+setting default: biases in auxiliary net will be init. to default number
+setting default: scale for weights in main net is 0.1 (applies to tn distribution)
+setting default: scale for weights in omega net is 0.1 (applies to tn distribution)
+setting default: loss is not relative
+setting default: penalty on all shifts from 1 to num_shifts
+setting default: penalty on all middle shifts from 1 to num_shifts_middle
+./exp2_best/Pendulum_2026_06_12_01_35_39_317136_error.csv
+New best val error 0.004223 (with reg. train err 0.004451 and reg. val err 0.004223)
+been5min reached, err = 0.004223078489304 < 0.250000000000000
+been20min reached, err = 0.004223078489304 < 0.020000000000000
+too slowly improving in first 40 min: err 0.004223078489304
+[[4.45109140e-03 4.22307849e-03 4.45109140e-03 4.22307849e-03
+  1.42031442e-03 1.34926743e-03 1.41202158e-03 1.34886859e-03
+  1.61874981e-03 1.52493641e-03 5.67287151e-09 5.86428817e-09
+  0.00000000e+00 0.00000000e+00 8.11038899e-13 8.11038899e-13]
+ [           nan            nan            nan            nan
+  1.44811219e-03 1.35945005e-03 1.45077577e-03 1.35791267e-03
+             nan            nan 5.68097702e-09 5.87210236e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.41912512e-03 1.35937461e-03 1.41465839e-03 1.35798682e-03
+             nan            nan 5.54750557e-09 5.88144511e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.38885423e-03 1.35973212e-03 1.40406203e-03 1.35821453e-03
+             nan            nan 5.96774674e-09 5.86941740e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.26211264e-03 1.36010197e-03 1.27259851e-03 1.35842827e-03
+             nan            nan 5.67282576e-09 5.85629811e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.28100358e-03 1.36068987e-03 1.28289207e-03 1.35890499e-03
+             nan            nan 5.77270320e-09 5.84330495e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.32782350e-03 1.36117882e-03 1.33114180e-03 1.35933538e-03
+             nan            nan 5.40950440e-09 5.83454884e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.31364423e-03 1.36178744e-03 1.31184480e-03 1.35983445e-03
+             nan            nan 5.77077541e-09 5.83108717e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.48120127e-03 1.36089104e-03 1.49300555e-03 1.35898427e-03
+             nan            nan 5.89481308e-09 5.83491300e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.48014433e-03 1.36211666e-03 1.47709390e-03 1.36007671e-03
+             nan            nan 5.33600231e-09 5.83886139e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.30941591e-03 1.35985320e-03 1.29059493e-03 1.35830545e-03
+             nan            nan 5.42452794e-09 5.86619686e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.34052907e-03 1.35961489e-03 1.33540737e-03 1.35814399e-03
+             nan            nan 5.92398042e-09 5.87353988e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.39381224e-03 1.35901570e-03 1.38476095e-03 1.35759567e-03
+             nan            nan 5.69541569e-09 5.88461413e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.41269236e-03 1.35962083e-03 1.41714385e-03 1.35827099e-03
+             nan            nan 5.82128123e-09 5.88034510e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.28352607e-03 1.36056449e-03 1.28427846e-03 1.35896006e-03
+             nan            nan 5.63931124e-09 5.85419446e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.26910908e-03 1.36051525e-03 1.26736972e-03 1.35879358e-03
+             nan            nan 5.93622396e-09 5.84865667e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.38821325e-03 1.36335264e-03 1.38800661e-03 1.36122783e-03
+             nan            nan 5.91303229e-09 5.85598814e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.41482835e-03 1.36446662e-03 1.42710027e-03 1.36219163e-03
+             nan            nan 5.80120441e-09 5.87394133e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.25834497e-03 1.36340247e-03 1.25134469e-03 1.36116566e-03
+             nan            nan 5.47237677e-09 5.86159299e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.40582898e-03 1.36139896e-03 1.39712018e-03 1.35944597e-03
+             nan            nan 5.99836980e-09 5.82672577e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.38685328e-03 1.36051176e-03 1.38494442e-03 1.35876494e-03
+             nan            nan 5.62557112e-09 5.84742965e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.25338684e-03 1.35968660e-03 1.25129218e-03 1.35804340e-03
+             nan            nan 5.80428017e-09 5.86334359e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.33732019e-03 1.35943561e-03 1.32052402e-03 1.35769777e-03
+             nan            nan 5.54075186e-09 5.86196869e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.53678469e-03 1.36000453e-03 1.52898126e-03 1.35822920e-03
+             nan            nan 5.56914781e-09 5.85245852e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.26389007e-03 1.36038288e-03 1.26466167e-03 1.35875121e-03
+             nan            nan 5.38138956e-09 5.85497428e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.25709129e-03 1.36105658e-03 1.24979357e-03 1.35929347e-03
+             nan            nan 5.34633893e-09 5.84001647e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.33888586e-03 1.36175891e-03 1.35026139e-03 1.35986554e-03
+             nan            nan 5.76879966e-09 5.82787862e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.47422729e-03 1.36287801e-03 1.48353796e-03 1.36079011e-03
+             nan            nan 5.37949640e-09 5.84935744e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.38424872e-03 1.36207615e-03 1.38855190e-03 1.36013317e-03
+             nan            nan 5.67348524e-09 5.83382409e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.35399157e-03 1.36051688e-03 1.33218791e-03 1.35884539e-03
+             nan            nan 5.81639359e-09 5.85122795e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.40639022e-03 1.36047974e-03 1.42070046e-03 1.35895750e-03
+             nan            nan 5.07880271e-09 5.85968873e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.42372306e-03 1.36006973e-03 1.42199395e-03 1.35855877e-03
+             nan            nan 5.72629322e-09 5.86541216e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.36483053e-03 1.35974772e-03 1.36410247e-03 1.35817577e-03
+             nan            nan 5.59054136e-09 5.86627236e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.31213502e-03 1.35997834e-03 1.32662791e-03 1.35836971e-03
+             nan            nan 5.86612003e-09 5.86130167e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.19982043e-03 1.36113365e-03 1.18163414e-03 1.35939976e-03
+             nan            nan 5.46133494e-09 5.84062176e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.40256365e-03 1.36226427e-03 1.39708328e-03 1.36038952e-03
+             nan            nan 6.00482464e-09 5.83251181e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.26767764e-03 1.36252749e-03 1.26041402e-03 1.36055960e-03
+             nan            nan 5.34469580e-09 5.83992277e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.32159435e-03 1.36136799e-03 1.31756335e-03 1.35948474e-03
+             nan            nan 5.99465366e-09 5.83039617e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.44805585e-03 1.36051967e-03 1.45162258e-03 1.35877996e-03
+             nan            nan 5.83921400e-09 5.84769300e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.27258489e-03 1.36000966e-03 1.27206265e-03 1.35838322e-03
+             nan            nan 5.82174264e-09 5.85995563e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.36983115e-03 1.36026111e-03 1.36364787e-03 1.35854760e-03
+             nan            nan 5.94799721e-09 5.85225202e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.36750785e-03 1.36048405e-03 1.38020201e-03 1.35879160e-03
+             nan            nan 5.79147130e-09 5.85053472e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.26050762e-03 1.36062584e-03 1.26980874e-03 1.35889172e-03
+             nan            nan 5.87575855e-09 5.84665205e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.42323750e-03 1.36034435e-03 1.43429625e-03 1.35861500e-03
+             nan            nan 5.93795013e-09 5.85038196e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.28607848e-03 1.36143190e-03 1.27986970e-03 1.35963666e-03
+             nan            nan 5.87634164e-09 5.83402970e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.30151107e-03 1.36256928e-03 1.30587327e-03 1.36058580e-03
+             nan            nan 5.66012082e-09 5.84111559e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.39831775e-03 1.36148476e-03 1.39212585e-03 1.35967287e-03
+             nan            nan 5.78222181e-09 5.83259752e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.29820337e-03 1.36037543e-03 1.30355672e-03 1.35863200e-03
+             nan            nan 5.85706417e-09 5.84928550e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.28129835e-03 1.35976821e-03 1.29066745e-03 1.35808985e-03
+             nan            nan 5.67550140e-09 5.86042193e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.45744998e-03 1.36061059e-03 1.44857867e-03 1.35875540e-03
+             nan            nan 5.84085003e-09 5.84084825e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.31524692e-03 1.36066403e-03 1.31244084e-03 1.35881419e-03
+             nan            nan 5.93617910e-09 5.84043347e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.26811408e-03 1.36062060e-03 1.26692199e-03 1.35880685e-03
+             nan            nan 5.92259086e-09 5.84273252e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.35845202e-03 1.36234856e-03 1.36400911e-03 1.36045506e-03
+             nan            nan 6.00666361e-09 5.83435122e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.48408301e-03 1.36288512e-03 1.48636638e-03 1.36088789e-03
+             nan            nan 5.67633629e-09 5.84511062e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]
+ [           nan            nan            nan            nan
+  1.23765902e-03 1.36301410e-03 1.22797850e-03 1.36103667e-03
+             nan            nan 5.88067994e-09 5.84547699e-09
+  0.00000000e+00 0.00000000e+00            nan            nan]]
+min train: nan, min val: nan, min reg. train: nan, min reg. val: nan
+setting default name of experiment
+setting default path for model
+[2, 80, 80, 2, 2, 80, 80, 2]
+[1, 170, 2]
+[1, 170, 1]
+setting default: activation function is ReLU
+setting default: choosing random seed of 362406250 and saving to params
+setting default: biases in main net will be init. to default number
+setting default: biases in auxiliary net will be init. to default number
+setting default: scale for weights in main net is 0.1 (applies to tn distribution)
+setting default: scale for weights in omega net is 0.1 (applies to tn distribution)
+setting default: loss is not relative
+setting default: penalty on all shifts from 1 to num_shifts
+setting default: penalty on all middle shifts from 1 to num_shifts_middle
+./exp2_best/Pendulum_2026_06_12_02_16_03_500668_error.csv
+New best val error 0.009322 (with reg. train err 0.007806 and reg. val err 0.009322)
+been5min reached, err = 0.009321986697614 < 0.250000000000000
+New best val error 0.005055 (with reg. train err 0.004871 and reg. val err 0.005055)
+New best val error 0.001693 (with reg. train err 0.001690 and reg. val err 0.001693)
+New best val error 0.000998 (with reg. train err 0.000870 and reg. val err 0.000998)
+New best val error 0.000557 (with reg. train err 0.000552 and reg. val err 0.000557)
+New best val error 0.000403 (with reg. train err 0.000373 and reg. val err 0.000403)
+New best val error 0.000349 (with reg. train err 0.000384 and reg. val err 0.000349)
+New best val error 0.000296 (with reg. train err 0.000295 and reg. val err 0.000296)
+New best val error 0.000265 (with reg. train err 0.000245 and reg. val err 0.000265)
+New best val error 0.000244 (with reg. train err 0.000216 and reg. val err 0.000244)
+New best val error 0.000224 (with reg. train err 0.000211 and reg. val err 0.000224)
+New best val error 0.000206 (with reg. train err 0.000191 and reg. val err 0.000206)
+New best val error 0.000197 (with reg. train err 0.000185 and reg. val err 0.000197)
+New best val error 0.000189 (with reg. train err 0.000187 and reg. val err 0.000189)
+New best val error 0.000172 (with reg. train err 0.000158 and reg. val err 0.000172)
+New best val error 0.000165 (with reg. train err 0.000169 and reg. val err 0.000165)
+been20min reached, err = 0.000164576806128 < 0.020000000000000
+New best val error 0.000158 (with reg. train err 0.000147 and reg. val err 0.000158)
+New best val error 0.000148 (with reg. train err 0.000148 and reg. val err 0.000148)
+New best val error 0.000141 (with reg. train err 0.000143 and reg. val err 0.000141)
+New best val error 0.000134 (with reg. train err 0.000124 and reg. val err 0.000134)
+New best val error 0.000131 (with reg. train err 0.000122 and reg. val err 0.000131)
+New best val error 0.000121 (with reg. train err 0.000107 and reg. val err 0.000121)
+New best val error 0.000117 (with reg. train err 0.000109 and reg. val err 0.000117)
+New best val error 0.000111 (with reg. train err 0.000104 and reg. val err 0.000111)
+New best val error 0.000103 (with reg. train err 0.000097 and reg. val err 0.000103)
+New best val error 0.000102 (with reg. train err 0.000101 and reg. val err 0.000102)
+New best val error 0.000095 (with reg. train err 0.000092 and reg. val err 0.000095)
+New best val error 0.000093 (with reg. train err 0.000086 and reg. val err 0.000093)
+New best val error 0.000084 (with reg. train err 0.000082 and reg. val err 0.000084)
+been40min reached, err = 0.000084205952589 < 0.002000000000000
+New best val error 0.000083 (with reg. train err 0.000083 and reg. val err 0.000083)
+New best val error 0.000082 (with reg. train err 0.000077 and reg. val err 0.000082)
+New best val error 0.000081 (with reg. train err 0.000079 and reg. val err 0.000081)
+New best val error 0.000079 (with reg. train err 0.000075 and reg. val err 0.000079)
+New best val error 0.000077 (with reg. train err 0.000076 and reg. val err 0.000077)
+New best val error 0.000077 (with reg. train err 0.000079 and reg. val err 0.000077)
+New best val error 0.000075 (with reg. train err 0.000073 and reg. val err 0.000075)
+New best val error 0.000074 (with reg. train err 0.000072 and reg. val err 0.000074)
+been1hr reached, err = 0.000073699222412 < 0.000200000000000
+min train: 0.000072201437, min val: 0.000073699222, min reg. train: 0.000072201437, min reg. val: 0.000073699222
+New best val error 0.000071 (with reg. train err 0.000074 and reg. val err 0.000071)
+New best val error 0.000070 (with reg. train err 0.000071 and reg. val err 0.000070)
+New best val error 0.000070 (with reg. train err 0.000067 and reg. val err 0.000070)
+New best val error 0.000069 (with reg. train err 0.000066 and reg. val err 0.000069)
+New best val error 0.000068 (with reg. train err 0.000062 and reg. val err 0.000068)
+New best val error 0.000067 (with reg. train err 0.000066 and reg. val err 0.000067)
+New best val error 0.000064 (with reg. train err 0.000065 and reg. val err 0.000064)
+New best val error 0.000061 (with reg. train err 0.000064 and reg. val err 0.000061)
+too slowly improving in first two hours: err 0.000060916194343
+[[7.80621683e-03 9.32198670e-03 7.80621683e-03 ... 0.00000000e+00
+  8.79999686e-13 8.79999686e-13]
+ [3.00246090e-01 3.24176043e-01 3.00246090e-01 ... 0.00000000e+00
+  9.05921876e-13 9.05921876e-13]
+ [7.85231829e-01 6.87251687e-01 7.85231829e-01 ... 0.00000000e+00
+  9.26917831e-13 9.26917831e-13]
+ ...
+ [8.34768434e-05 8.11478167e-05 8.34768434e-05 ... 0.00000000e+00
+  1.57963399e-12 1.57963399e-12]
+ [7.06362189e-05 7.27965671e-05 7.06362189e-05 ... 0.00000000e+00
+  1.58698358e-12 1.58698358e-12]
+ [7.20702810e-05 6.90661836e-05 7.20702810e-05 ... 0.00000000e+00
+  1.59168544e-12 1.59168544e-12]]
+min train: 0.000054824581, min val: 0.000060916194, min reg. train: 0.000054824581, min reg. val: 0.000060916194
+setting default name of experiment
+setting default path for model
+[2, 80, 80, 2, 2, 80, 80, 2]
+[1, 170, 2]
+[1, 170, 1]
+setting default: activation function is ReLU
+setting default: choosing random seed of 912961408 and saving to params
+setting default: biases in main net will be init. to default number
+setting default: biases in auxiliary net will be init. to default number
+setting default: scale for weights in main net is 0.1 (applies to tn distribution)
+setting default: scale for weights in omega net is 0.1 (applies to tn distribution)
+setting default: loss is not relative
+setting default: penalty on all shifts from 1 to num_shifts
+setting default: penalty on all middle shifts from 1 to num_shifts_middle
+./exp2_best/Pendulum_2026_06_12_04_16_32_296133_error.csv
+New best val error 0.004220 (with reg. train err 0.004307 and reg. val err 0.004220)
+been5min reached, err = 0.004219782073051 < 0.250000000000000
+New best val error 0.001604 (with reg. train err 0.001711 and reg. val err 0.001604)
+New best val error 0.000977 (with reg. train err 0.001009 and reg. val err 0.000977)
+New best val error 0.000558 (with reg. train err 0.000562 and reg. val err 0.000558)
+New best val error 0.000407 (with reg. train err 0.000382 and reg. val err 0.000407)
+New best val error 0.000345 (with reg. train err 0.000327 and reg. val err 0.000345)
+New best val error 0.000297 (with reg. train err 0.000262 and reg. val err 0.000297)
+New best val error 0.000255 (with reg. train err 0.000243 and reg. val err 0.000255)
+New best val error 0.000238 (with reg. train err 0.000235 and reg. val err 0.000238)
+New best val error 0.000216 (with reg. train err 0.000185 and reg. val err 0.000216)
+New best val error 0.000198 (with reg. train err 0.000187 and reg. val err 0.000198)
+New best val error 0.000189 (with reg. train err 0.000189 and reg. val err 0.000189)
+New best val error 0.000176 (with reg. train err 0.000161 and reg. val err 0.000176)
+New best val error 0.000165 (with reg. train err 0.000175 and reg. val err 0.000165)
+New best val error 0.000158 (with reg. train err 0.000152 and reg. val err 0.000158)
+New best val error 0.000148 (with reg. train err 0.000144 and reg. val err 0.000148)
+New best val error 0.000142 (with reg. train err 0.000128 and reg. val err 0.000142)
+New best val error 0.000136 (with reg. train err 0.000128 and reg. val err 0.000136)
+been20min reached, err = 0.000136320682941 < 0.020000000000000
+New best val error 0.000133 (with reg. train err 0.000129 and reg. val err 0.000133)
+New best val error 0.000124 (with reg. train err 0.000119 and reg. val err 0.000124)
+New best val error 0.000122 (with reg. train err 0.000120 and reg. val err 0.000122)
+New best val error 0.000117 (with reg. train err 0.000114 and reg. val err 0.000117)
+New best val error 0.000116 (with reg. train err 0.000118 and reg. val err 0.000116)
+New best val error 0.000110 (with reg. train err 0.000106 and reg. val err 0.000110)
+New best val error 0.000106 (with reg. train err 0.000109 and reg. val err 0.000106)
+New best val error 0.000100 (with reg. train err 0.000097 and reg. val err 0.000100)
+New best val error 0.000097 (with reg. train err 0.000101 and reg. val err 0.000097)
+been40min reached, err = 0.000096510433650 < 0.002000000000000
+New best val error 0.000095 (with reg. train err 0.000094 and reg. val err 0.000095)
+New best val error 0.000093 (with reg. train err 0.000084 and reg. val err 0.000093)
+New best val error 0.000091 (with reg. train err 0.000090 and reg. val err 0.000091)
+New best val error 0.000090 (with reg. train err 0.000081 and reg. val err 0.000090)
+been1hr reached, err = 0.000090063171228 < 0.000200000000000
+min train: 0.000080680365, min val: 0.000090063171, min reg. train: 0.000080680365, min reg. val: 0.000090063171
+New best val error 0.000088 (with reg. train err 0.000084 and reg. val err 0.000088)
+New best val error 0.000088 (with reg. train err 0.000093 and reg. val err 0.000088)
+New best val error 0.000086 (with reg. train err 0.000090 and reg. val err 0.000086)
+New best val error 0.000083 (with reg. train err 0.000079 and reg. val err 0.000083)
+New best val error 0.000079 (with reg. train err 0.000074 and reg. val err 0.000079)
+New best val error 0.000079 (with reg. train err 0.000077 and reg. val err 0.000079)
+New best val error 0.000078 (with reg. train err 0.000073 and reg. val err 0.000078)
+New best val error 0.000074 (with reg. train err 0.000069 and reg. val err 0.000074)
+New best val error 0.000072 (with reg. train err 0.000069 and reg. val err 0.000072)
+New best val error 0.000071 (with reg. train err 0.000071 and reg. val err 0.000071)
+too slowly improving in first two hours: err 0.000071184309490
+[[4.30720439e-03 4.21978207e-03 4.30720439e-03 ... 0.00000000e+00
+  8.16592074e-13 8.16592074e-13]
+ [1.41417116e-01 1.35723054e-01 1.41417116e-01 ... 0.00000000e+00
+  8.37746810e-13 8.37746810e-13]
+ [6.12834632e-01 6.01508558e-01 6.12834632e-01 ... 0.00000000e+00
+  8.73060901e-13 8.73060901e-13]
+ ...
+ [8.06884709e-05 7.98464825e-05 8.06884709e-05 ... 0.00000000e+00
+  1.55585603e-12 1.55585603e-12]
+ [7.92146166e-05 8.29464116e-05 7.92146166e-05 ... 0.00000000e+00
+  1.55951196e-12 1.55951196e-12]
+ [7.15354327e-05 7.22972545e-05 7.15354327e-05 ... 0.00000000e+00
+  1.56180635e-12 1.56180635e-12]]
+min train: 0.000067827888, min val: 0.000071184309, min reg. train: 0.000067827888, min reg. val: 0.000071184309
+setting default name of experiment
+setting default path for model
+[2, 80, 80, 2, 2, 80, 80, 2]
+[1, 170, 2]
+[1, 170, 1]
+setting default: activation function is ReLU
+setting default: choosing random seed of 410490057 and saving to params
+setting default: biases in main net will be init. to default number
+setting default: biases in auxiliary net will be init. to default number
+setting default: scale for weights in main net is 0.1 (applies to tn distribution)
+setting default: scale for weights in omega net is 0.1 (applies to tn distribution)
+setting default: loss is not relative
+setting default: penalty on all shifts from 1 to num_shifts
+setting default: penalty on all middle shifts from 1 to num_shifts_middle
+./exp2_best/Pendulum_2026_06_12_06_16_46_139416_error.csv
+New best val error 0.003764 (with reg. train err 0.003658 and reg. val err 0.003764)
+been5min reached, err = 0.003763552056625 < 0.250000000000000
+New best val error 0.003469 (with reg. train err 0.003525 and reg. val err 0.003469)
+New best val error 0.002368 (with reg. train err 0.002276 and reg. val err 0.002368)
+New best val error 0.001730 (with reg. train err 0.001804 and reg. val err 0.001730)
+New best val error 0.000979 (with reg. train err 0.000977 and reg. val err 0.000979)
+New best val error 0.000447 (with reg. train err 0.000478 and reg. val err 0.000447)
+New best val error 0.000279 (with reg. train err 0.000292 and reg. val err 0.000279)
+New best val error 0.000182 (with reg. train err 0.000191 and reg. val err 0.000182)
+New best val error 0.000146 (with reg. train err 0.000148 and reg. val err 0.000146)
+New best val error 0.000129 (with reg. train err 0.000135 and reg. val err 0.000129)
+New best val error 0.000113 (with reg. train err 0.000117 and reg. val err 0.000113)
+New best val error 0.000101 (with reg. train err 0.000097 and reg. val err 0.000101)
+New best val error 0.000094 (with reg. train err 0.000091 and reg. val err 0.000094)
+New best val error 0.000084 (with reg. train err 0.000089 and reg. val err 0.000084)
+New best val error 0.000079 (with reg. train err 0.000074 and reg. val err 0.000079)
+New best val error 0.000078 (with reg. train err 0.000072 and reg. val err 0.000078)
+been20min reached, err = 0.000078490753367 < 0.020000000000000
+New best val error 0.000068 (with reg. train err 0.000072 and reg. val err 0.000068)
+New best val error 0.000066 (with reg. train err 0.000068 and reg. val err 0.000066)
+New best val error 0.000063 (with reg. train err 0.000056 and reg. val err 0.000063)
+New best val error 0.000059 (with reg. train err 0.000058 and reg. val err 0.000059)
+New best val error 0.000057 (with reg. train err 0.000058 and reg. val err 0.000057)
+New best val error 0.000055 (with reg. train err 0.000056 and reg. val err 0.000055)
+New best val error 0.000054 (with reg. train err 0.000055 and reg. val err 0.000054)
+New best val error 0.000053 (with reg. train err 0.000053 and reg. val err 0.000053)
+New best val error 0.000052 (with reg. train err 0.000051 and reg. val err 0.000052)
+New best val error 0.000046 (with reg. train err 0.000046 and reg. val err 0.000046)
+New best val error 0.000043 (with reg. train err 0.000041 and reg. val err 0.000043)
+New best val error 0.000042 (with reg. train err 0.000043 and reg. val err 0.000042)
+New best val error 0.000041 (with reg. train err 0.000038 and reg. val err 0.000041)
+New best val error 0.000040 (with reg. train err 0.000041 and reg. val err 0.000040)
+New best val error 0.000040 (with reg. train err 0.000034 and reg. val err 0.000040)
+New best val error 0.000038 (with reg. train err 0.000037 and reg. val err 0.000038)
+been40min reached, err = 0.000038241236325 < 0.002000000000000
+New best val error 0.000038 (with reg. train err 0.000036 and reg. val err 0.000038)
+New best val error 0.000037 (with reg. train err 0.000033 and reg. val err 0.000037)
+New best val error 0.000034 (with reg. train err 0.000031 and reg. val err 0.000034)
+New best val error 0.000033 (with reg. train err 0.000033 and reg. val err 0.000033)
+New best val error 0.000033 (with reg. train err 0.000030 and reg. val err 0.000033)
+New best val error 0.000032 (with reg. train err 0.000033 and reg. val err 0.000032)
+New best val error 0.000032 (with reg. train err 0.000034 and reg. val err 0.000032)
+New best val error 0.000030 (with reg. train err 0.000029 and reg. val err 0.000030)
+New best val error 0.000028 (with reg. train err 0.000029 and reg. val err 0.000028)
+New best val error 0.000027 (with reg. train err 0.000026 and reg. val err 0.000027)
+been1hr reached, err = 0.000027215868613 < 0.000200000000000
+min train: 0.000025620822, min val: 0.000027215869, min reg. train: 0.000025620824, min reg. val: 0.000027215870
+New best val error 0.000026 (with reg. train err 0.000025 and reg. val err 0.000026)
+New best val error 0.000026 (with reg. train err 0.000026 and reg. val err 0.000026)
+New best val error 0.000025 (with reg. train err 0.000023 and reg. val err 0.000025)
+New best val error 0.000022 (with reg. train err 0.000024 and reg. val err 0.000022)
+New best val error 0.000022 (with reg. train err 0.000022 and reg. val err 0.000022)
+New best val error 0.000021 (with reg. train err 0.000021 and reg. val err 0.000021)
+New best val error 0.000021 (with reg. train err 0.000019 and reg. val err 0.000021)

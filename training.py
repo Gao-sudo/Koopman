@@ -10,9 +10,7 @@ import helperfns
 import networkarch as net
 
 
-DTYPE = ms.float32
-SQUARE = ops.Square()
-ABS = ops.Abs()
+DTYPE = ms.float64
 REDUCE_MEAN = ops.ReduceMean()
 REDUCE_MAX = ops.ReduceMax()
 REDUCE_SUM = ops.ReduceSum()
@@ -23,15 +21,15 @@ def _scalar(value):
 
 
 def _to_tensor(array):
-    return Tensor(np.asarray(array, dtype=np.float32), DTYPE)
+    return Tensor(np.asarray(array, dtype=np.float64), DTYPE)
 
 
 def _mse(value):
-    return REDUCE_MEAN(REDUCE_MEAN(SQUARE(value), 1))
+    return REDUCE_MEAN(REDUCE_MEAN(ops.square(value), 1))
 
 
 def _linf(value):
-    return REDUCE_MAX(ABS(value))
+    return REDUCE_MAX(ops.abs(value))
 
 
 def define_loss(model, x, params):
@@ -108,11 +106,11 @@ def define_regularization(params, model):
 
     if params['L1_lam']:
         for parameter in model.trainable_params():
-            loss_l1 = loss_l1 + params['L1_lam'] * REDUCE_SUM(ABS(parameter))
+            loss_l1 = loss_l1 + params['L1_lam'] * REDUCE_SUM(ops.abs(parameter))
 
     if params['L2_lam']:
         for value in model.weights.values():
-            loss_l2 = loss_l2 + params['L2_lam'] * 0.5 * REDUCE_SUM(SQUARE(value))
+            loss_l2 = loss_l2 + params['L2_lam'] * 0.5 * REDUCE_SUM(ops.square(value))
 
     return loss_l1, loss_l2
 

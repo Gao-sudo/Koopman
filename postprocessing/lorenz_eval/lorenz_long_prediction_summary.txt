@@ -1,0 +1,8 @@
+model=exp_lorenz_best/Lorenz_2026_06_11_15_54_48_756679_model.pkl
+steps=500
+mean_mse=1.081552432426e+00
+final_mse=1.448973096412e+00
+mean_relative_l2=1.101852799490e+00
+final_relative_l2=1.466970952462e+00
+threshold=0.500000
+first_threshold_time=0.21

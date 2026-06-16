@@ -1,0 +1,67 @@
+nohup: ignoring input
+[WARNING] VM(57546,7fb8307fc700,python):2026-06-10-18:18:39.439.762 [mindspore/ccsrc/runtime/pynative/op_task.h:105] Run] Op build failed, no need to launch.
+setting default name of experiment
+setting default path for model
+[2, 10, 10, 10, 2, 2, 10, 10, 10, 2]
+[1, 15, 15, 2]
+[1, 15, 15, 1]
+setting default: activation function is ReLU
+setting default: choosing random seed of 315366429 and saving to params
+setting default: distribution for weights on main net is tn (truncated normal)
+setting default: distribution for weights on auxiliary net is tn (truncated normal)
+setting default: biases in main net will be init. to default number
+setting default: biases in auxiliary net will be init. to default number
+setting default: scale for weights in main net is 0.1 (applies to tn distribution)
+setting default: scale for weights in omega net is 0.1 (applies to tn distribution)
+setting default: loss is not relative
+setting default: penalty on all shifts from 1 to num_shifts
+setting default: penalty on all middle shifts from 1 to num_shifts_middle
+./exp1/DiscreteSpectrumExample_2026_06_10_18_16_46_433768_error.csv
+Traceback (most recent call last):
+  File "DiscreteSpectrumExampleExperiment.py", line 100, in <module>
+    training.main_exp(copy.deepcopy(params))
+  File "/home/ma-user/work/Koopman/training.py", line 285, in main_exp
+    try_net(data_val, params)
+  File "/home/ma-user/work/Koopman/training.py", line 210, in try_net
+    train_cell_autoencoder(batch_ms)
+  File "/home/ma-user/anaconda3/envs/MindSpore/lib/python3.7/site-packages/mindspore/nn/cell.py", line 612, in __call__
+    raise err
+  File "/home/ma-user/anaconda3/envs/MindSpore/lib/python3.7/site-packages/mindspore/nn/cell.py", line 609, in __call__
+    output = self._run_construct(cast_inputs, kwargs)
+  File "/home/ma-user/anaconda3/envs/MindSpore/lib/python3.7/site-packages/mindspore/nn/cell.py", line 429, in _run_construct
+    output = self.construct(*cast_inputs, **kwargs)
+  File "/home/ma-user/anaconda3/envs/MindSpore/lib/python3.7/site-packages/mindspore/nn/wrap/cell_wrapper.py", line 373, in construct
+    loss = self.network(*inputs)
+  File "/home/ma-user/anaconda3/envs/MindSpore/lib/python3.7/site-packages/mindspore/nn/cell.py", line 612, in __call__
+    raise err
+  File "/home/ma-user/anaconda3/envs/MindSpore/lib/python3.7/site-packages/mindspore/nn/cell.py", line 609, in __call__
+    output = self._run_construct(cast_inputs, kwargs)
+  File "/home/ma-user/anaconda3/envs/MindSpore/lib/python3.7/site-packages/mindspore/nn/cell.py", line 429, in _run_construct
+    output = self.construct(*cast_inputs, **kwargs)
+  File "/home/ma-user/work/Koopman/training.py", line 144, in construct
+    loss1, _, _, _, loss = define_loss(self.model, x, self.params)
+  File "/home/ma-user/work/Koopman/training.py", line 41, in define_loss
+    y, g_list = model(x)
+  File "/home/ma-user/anaconda3/envs/MindSpore/lib/python3.7/site-packages/mindspore/nn/cell.py", line 612, in __call__
+    raise err
+  File "/home/ma-user/anaconda3/envs/MindSpore/lib/python3.7/site-packages/mindspore/nn/cell.py", line 609, in __call__
+    output = self._run_construct(cast_inputs, kwargs)
+  File "/home/ma-user/anaconda3/envs/MindSpore/lib/python3.7/site-packages/mindspore/nn/cell.py", line 429, in _run_construct
+    output = self.construct(*cast_inputs, **kwargs)
+  File "/home/ma-user/work/Koopman/networkarch.py", line 246, in construct
+    g_list = self.encode_shifts(x)
+  File "/home/ma-user/work/Koopman/networkarch.py", line 242, in encode_shifts
+    g_list.append(self.encoder_apply_one_shift(x[shift, :, :]))
+  File "/home/ma-user/work/Koopman/networkarch.py", line 219, in encoder_apply_one_shift
+    return self.encoder(x_shift)
+  File "/home/ma-user/anaconda3/envs/MindSpore/lib/python3.7/site-packages/mindspore/nn/cell.py", line 612, in __call__
+    raise err
+  File "/home/ma-user/anaconda3/envs/MindSpore/lib/python3.7/site-packages/mindspore/nn/cell.py", line 609, in __call__
+    output = self._run_construct(cast_inputs, kwargs)
+  File "/home/ma-user/anaconda3/envs/MindSpore/lib/python3.7/site-packages/mindspore/nn/cell.py", line 429, in _run_construct
+    output = self.construct(*cast_inputs, **kwargs)
+  File "/home/ma-user/work/Koopman/networkarch.py", line 107, in construct
+    prev_layer = apply_activation(prev_layer, self.act_type)
+  File "/home/ma-user/work/Koopman/networkarch.py", line 115, in apply_activation
+    return ops.relu(x)
+AttributeError: module 'mindspore.ops' has no attribute 'relu'

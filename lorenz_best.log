@@ -1,0 +1,131 @@
+nohup: ignoring input
+setting default name of experiment
+setting default path for model
+[3, 80, 80, 3, 3, 80, 80, 3]
+[1, 80, 80, 2]
+[1, 80, 80, 1]
+setting default: activation function is ReLU
+setting default: choosing random seed of 307638733 and saving to params
+setting default: biases in main net will be init. to default number
+setting default: biases in auxiliary net will be init. to default number
+setting default: scale for weights in main net is 0.1 (applies to tn distribution)
+setting default: scale for weights in omega net is 0.1 (applies to tn distribution)
+setting default: loss is not relative
+setting default: penalty on all shifts from 1 to num_shifts
+setting default: penalty on all middle shifts from 1 to num_shifts_middle
+./exp_lorenz_best/Lorenz_2026_06_11_15_54_48_756679_error.csv
+New best val error 0.025771 (with reg. train err 0.025799 and reg. val err 0.025771)
+been5min reached, err = 0.025771373882890 < 1.000000000000000
+New best val error 0.019536 (with reg. train err 0.019853 and reg. val err 0.019536)
+New best val error 0.016519 (with reg. train err 0.017691 and reg. val err 0.016519)
+New best val error 0.014221 (with reg. train err 0.015013 and reg. val err 0.014221)
+New best val error 0.013004 (with reg. train err 0.013776 and reg. val err 0.013004)
+New best val error 0.012310 (with reg. train err 0.013281 and reg. val err 0.012310)
+New best val error 0.011814 (with reg. train err 0.012230 and reg. val err 0.011814)
+New best val error 0.011458 (with reg. train err 0.011302 and reg. val err 0.011458)
+New best val error 0.011221 (with reg. train err 0.011413 and reg. val err 0.011221)
+New best val error 0.011016 (with reg. train err 0.011290 and reg. val err 0.011016)
+New best val error 0.010877 (with reg. train err 0.011605 and reg. val err 0.010877)
+New best val error 0.010758 (with reg. train err 0.012480 and reg. val err 0.010758)
+New best val error 0.010650 (with reg. train err 0.011356 and reg. val err 0.010650)
+been20min reached, err = 0.010650329291821 < 0.200000000000000
+New best val error 0.010553 (with reg. train err 0.010229 and reg. val err 0.010553)
+New best val error 0.010475 (with reg. train err 0.010541 and reg. val err 0.010475)
+New best val error 0.010407 (with reg. train err 0.011247 and reg. val err 0.010407)
+New best val error 0.010332 (with reg. train err 0.011831 and reg. val err 0.010332)
+New best val error 0.010276 (with reg. train err 0.010491 and reg. val err 0.010276)
+New best val error 0.010182 (with reg. train err 0.010872 and reg. val err 0.010182)
+New best val error 0.010110 (with reg. train err 0.010481 and reg. val err 0.010110)
+New best val error 0.010013 (with reg. train err 0.010622 and reg. val err 0.010013)
+New best val error 0.009927 (with reg. train err 0.010583 and reg. val err 0.009927)
+New best val error 0.009800 (with reg. train err 0.010389 and reg. val err 0.009800)
+New best val error 0.009678 (with reg. train err 0.010363 and reg. val err 0.009678)
+New best val error 0.009530 (with reg. train err 0.009794 and reg. val err 0.009530)
+New best val error 0.009380 (with reg. train err 0.009686 and reg. val err 0.009380)
+New best val error 0.009221 (with reg. train err 0.008982 and reg. val err 0.009221)
+New best val error 0.009065 (with reg. train err 0.009272 and reg. val err 0.009065)
+New best val error 0.008925 (with reg. train err 0.009087 and reg. val err 0.008925)
+New best val error 0.008816 (with reg. train err 0.009167 and reg. val err 0.008816)
+New best val error 0.008707 (with reg. train err 0.009178 and reg. val err 0.008707)
+New best val error 0.008641 (with reg. train err 0.009554 and reg. val err 0.008641)
+New best val error 0.008556 (with reg. train err 0.008991 and reg. val err 0.008556)
+New best val error 0.008494 (with reg. train err 0.008661 and reg. val err 0.008494)
+New best val error 0.008450 (with reg. train err 0.008711 and reg. val err 0.008450)
+been40min reached, err = 0.008450118824840 < 0.100000000000000
+New best val error 0.008363 (with reg. train err 0.009206 and reg. val err 0.008363)
+New best val error 0.008313 (with reg. train err 0.008834 and reg. val err 0.008313)
+New best val error 0.008261 (with reg. train err 0.009102 and reg. val err 0.008261)
+New best val error 0.008175 (with reg. train err 0.008409 and reg. val err 0.008175)
+New best val error 0.008080 (with reg. train err 0.008871 and reg. val err 0.008080)
+New best val error 0.007983 (with reg. train err 0.008639 and reg. val err 0.007983)
+New best val error 0.007841 (with reg. train err 0.008419 and reg. val err 0.007841)
+New best val error 0.007638 (with reg. train err 0.007660 and reg. val err 0.007638)
+New best val error 0.007425 (with reg. train err 0.007670 and reg. val err 0.007425)
+New best val error 0.007135 (with reg. train err 0.007952 and reg. val err 0.007135)
+New best val error 0.006844 (with reg. train err 0.007095 and reg. val err 0.006844)
+New best val error 0.006634 (with reg. train err 0.006461 and reg. val err 0.006634)
+New best val error 0.006606 (with reg. train err 0.007092 and reg. val err 0.006606)
+New best val error 0.006363 (with reg. train err 0.006678 and reg. val err 0.006363)
+New best val error 0.006244 (with reg. train err 0.006076 and reg. val err 0.006244)
+New best val error 0.006017 (with reg. train err 0.006403 and reg. val err 0.006017)
+New best val error 0.005925 (with reg. train err 0.006105 and reg. val err 0.005925)
+New best val error 0.005820 (with reg. train err 0.005953 and reg. val err 0.005820)
+New best val error 0.005739 (with reg. train err 0.005754 and reg. val err 0.005739)
+been1hr reached, err = 0.005739375948906 < 0.050000000000000
+Halfway through time, err = 0.005739375948906 < 0.200000000000000
+min train: 0.005754251964, min val: 0.005739375949, min reg. train: 0.005754271988, min reg. val: 0.005739395972
+New best val error 0.005636 (with reg. train err 0.005848 and reg. val err 0.005636)
+New best val error 0.005606 (with reg. train err 0.005871 and reg. val err 0.005606)
+New best val error 0.005491 (with reg. train err 0.005732 and reg. val err 0.005491)
+New best val error 0.005397 (with reg. train err 0.005821 and reg. val err 0.005397)
+New best val error 0.005312 (with reg. train err 0.004988 and reg. val err 0.005312)
+New best val error 0.005203 (with reg. train err 0.005013 and reg. val err 0.005203)
+New best val error 0.005136 (with reg. train err 0.005039 and reg. val err 0.005136)
+New best val error 0.005062 (with reg. train err 0.005468 and reg. val err 0.005062)
+New best val error 0.004929 (with reg. train err 0.004891 and reg. val err 0.004929)
+New best val error 0.004783 (with reg. train err 0.005045 and reg. val err 0.004783)
+New best val error 0.004738 (with reg. train err 0.004783 and reg. val err 0.004738)
+New best val error 0.004661 (with reg. train err 0.004211 and reg. val err 0.004661)
+New best val error 0.004568 (with reg. train err 0.004842 and reg. val err 0.004568)
+New best val error 0.004561 (with reg. train err 0.004298 and reg. val err 0.004561)
+New best val error 0.004467 (with reg. train err 0.004451 and reg. val err 0.004467)
+New best val error 0.004441 (with reg. train err 0.004235 and reg. val err 0.004441)
+New best val error 0.004396 (with reg. train err 0.003826 and reg. val err 0.004396)
+New best val error 0.004354 (with reg. train err 0.004137 and reg. val err 0.004354)
+New best val error 0.004282 (with reg. train err 0.004728 and reg. val err 0.004282)
+New best val error 0.004186 (with reg. train err 0.004631 and reg. val err 0.004186)
+New best val error 0.004151 (with reg. train err 0.004243 and reg. val err 0.004151)
+New best val error 0.004118 (with reg. train err 0.003925 and reg. val err 0.004118)
+New best val error 0.004054 (with reg. train err 0.004066 and reg. val err 0.004054)
+New best val error 0.004030 (with reg. train err 0.003982 and reg. val err 0.004030)
+New best val error 0.004025 (with reg. train err 0.003663 and reg. val err 0.004025)
+New best val error 0.003968 (with reg. train err 0.004003 and reg. val err 0.003968)
+New best val error 0.003950 (with reg. train err 0.004098 and reg. val err 0.003950)
+New best val error 0.003889 (with reg. train err 0.003816 and reg. val err 0.003889)
+New best val error 0.003840 (with reg. train err 0.003768 and reg. val err 0.003840)
+New best val error 0.003815 (with reg. train err 0.003649 and reg. val err 0.003815)
+New best val error 0.003737 (with reg. train err 0.004035 and reg. val err 0.003737)
+New best val error 0.003709 (with reg. train err 0.004076 and reg. val err 0.003709)
+New best val error 0.003618 (with reg. train err 0.004197 and reg. val err 0.003618)
+New best val error 0.003497 (with reg. train err 0.003375 and reg. val err 0.003497)
+New best val error 0.003443 (with reg. train err 0.003148 and reg. val err 0.003443)
+New best val error 0.003300 (with reg. train err 0.003518 and reg. val err 0.003300)
+New best val error 0.003228 (with reg. train err 0.003545 and reg. val err 0.003228)
+New best val error 0.003103 (with reg. train err 0.003329 and reg. val err 0.003103)
+New best val error 0.003012 (with reg. train err 0.002918 and reg. val err 0.003012)
+been2hr reached, err = 0.003012059489265 < 0.020000000000000
+min train: 0.002917658770, min val: 0.003012059489, min reg. train: 0.002917692298, min reg. val: 0.003012093017
+[[2.57992819e-02 2.57713739e-02 2.57992931e-02 ... 0.00000000e+00
+  1.10764615e-08 1.10764615e-08]
+ [9.09248739e-02 9.71616358e-02 9.09248814e-02 ... 0.00000000e+00
+  1.11373035e-08 1.11373035e-08]
+ [3.92991394e-01 3.73184353e-01 3.92991394e-01 ... 0.00000000e+00
+  1.13107337e-08 1.13107337e-08]
+ ...
+ [3.32877785e-03 3.10343876e-03 3.32881068e-03 ... 0.00000000e+00
+  3.29258150e-08 3.29258150e-08]
+ [3.58328247e-03 3.18376720e-03 3.58331576e-03 ... 0.00000000e+00
+  3.32954038e-08 3.32954038e-08]
+ [2.91765877e-03 3.01205949e-03 2.91769230e-03 ... 0.00000000e+00
+  3.35974129e-08 3.35974129e-08]]
+min train: 0.002917658770, min val: 0.003012059489, min reg. train: 0.002917692298, min reg. val: 0.003012093017
